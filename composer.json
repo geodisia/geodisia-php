@@ -1,0 +1,8 @@
+{
+  "name": "geodisia/landing",
+  "description": "Landing page bilingüe de GeoDisIA",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}

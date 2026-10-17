@@ -1,0 +1,152 @@
+{
+  "es": {
+    "meta": {
+      "title": "GeoDisIA | Rastreo GPS para carga, autos, motos, personas y mascotas",
+      "description": "GeoDisIA ofrece rastreo GPS para transporte de carga, automóviles, motos, personas y mascotas. Solicita información a un asesor.",
+      "privacyTitle": "Aviso de Privacidad | GeoDisIA",
+      "privacyDescription": "Aviso de privacidad de GeoDisIA: datos que tratamos, finalidades y cómo ejercer tus derechos ARCO."
+    },
+    "nav": { "home": "Inicio", "services": "Servicios", "benefits": "Beneficios", "contact": "Contacto", "cta": "Solicitar información", "menu": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "skip": "Saltar al contenido", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege." },
+    "slogan": "Localiza. Analiza. Protege.",
+    "hero": {
+      "eyebrow": "Rastreo GPS",
+      "title": "Rastreo GPS para tu negocio y tu vida diaria",
+      "text": "Conoce la ubicación de tus vehículos, acompaña los desplazamientos de tus seres queridos y facilita la localización de tus mascotas con GeoDisIA.",
+      "primary": "Hablar con un asesor",
+      "secondary": "Conocer los servicios",
+      "imgAlt": "Vista aérea de un distribuidor vial con trayectorias de vehículos al atardecer"
+    },
+    "services": {
+      "eyebrow": "Servicios",
+      "title": "Soluciones de rastreo para cada necesidad",
+      "cta": "Solicitar información",
+      "note": "Imágenes ilustrativas.",
+      "items": {
+        "carga": { "title": "GPS para transporte de carga", "text": "Da seguimiento a la ubicación de tus unidades y mantén mayor visibilidad de sus recorridos. Facilita la coordinación del transporte y reduce el tiempo dedicado a confirmar dónde se encuentra una unidad.", "alt": "Tractocamión circulando por una carretera al amanecer" },
+        "auto": { "title": "GPS para automóviles", "text": "Consulta la ubicación de tu automóvil y mantén una referencia de sus desplazamientos. Una forma práctica de tener mayor control y tranquilidad en tu día a día.", "alt": "Automóvil estacionado en una calle de la ciudad al anochecer" },
+        "moto": { "title": "GPS para motos", "text": "Conoce dónde se encuentra tu moto y da seguimiento a sus recorridos, tanto para movilidad personal como para actividades de trabajo.", "alt": "Motociclista circulando por una vía urbana" },
+        "personas": { "title": "GPS para personas", "text": "Facilita la localización y el acompañamiento de personas mediante información de ubicación compartida de manera acordada. Apoya la coordinación con familiares y responsables de su cuidado.", "alt": "Madre e hijo caminando de la mano en un parque" },
+        "mascotas": { "title": "GPS para mascotas", "text": "Obtén una referencia de ubicación de tu mascota para acompañar sus paseos y facilitar su búsqueda si se aleja. Una ayuda adicional para su cuidado.", "alt": "Perro golden retriever corriendo en el pasto" }
+      }
+    },
+    "benefits": {
+      "eyebrow": "Beneficios",
+      "title": "Información de ubicación que facilita tus decisiones",
+      "items": [
+        { "title": "Mayor visibilidad", "text": "Consulta la ubicación de lo que te importa desde un solo lugar." },
+        { "title": "Mejor coordinación", "text": "Organiza recorridos y actividades con información de ubicación a la mano." },
+        { "title": "Menos tiempo confirmando", "text": "Reduce las llamadas y mensajes para saber dónde se encuentra un vehículo." },
+        { "title": "Mayor tranquilidad", "text": "Acompaña los desplazamientos de personas y mascotas con más confianza." }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contacto",
+      "title": "Hablemos de tu solución de rastreo",
+      "text": "Cuéntanos qué necesitas localizar. Nuestro equipo te orientará sobre el servicio de GeoDisIA que mejor se adapte a tu caso.",
+      "emailLabel": "Correo", "phoneLabel": "Teléfono", "webLabel": "Sitio web",
+      "form": {
+        "name": "Nombre", "email": "Correo", "phone": "Teléfono", "service": "Servicio de interés", "servicePlaceholder": "Selecciona un servicio", "message": "Mensaje",
+        "privacy": "Usaremos tus datos únicamente para responder a tu solicitud. Consulta nuestro", "privacyLink": "Aviso de Privacidad",
+        "submit": "Enviar solicitud", "sending": "Enviando…",
+        "success": "Gracias. Recibimos tu solicitud y un asesor se pondrá en contacto contigo.",
+        "failure": "No pudimos enviar tu solicitud en este momento. Escríbenos directamente por correo, teléfono o WhatsApp.",
+        "notConfigured": "El envío del formulario aún no está configurado. Escríbenos directamente por correo, teléfono o WhatsApp.",
+        "errors": { "name": "Escribe tu nombre.", "email": "Escribe un correo válido.", "phone": "Escribe un teléfono válido (al menos 10 dígitos).", "service": "Selecciona un servicio.", "message": "Escribe un mensaje de al menos 10 caracteres.", "spam": "No pudimos validar el envío. Intenta de nuevo.", "rate": "Has enviado varias solicitudes. Intenta más tarde." }
+      }
+    },
+    "whatsapp": { "label": "Escríbenos por WhatsApp", "message": "Hola, me interesa conocer los servicios de rastreo GPS de GeoDisIA." },
+    "footer": { "services": "Servicios", "contact": "Contacto", "privacy": "Políticas de Privacidad", "rights": "Todos los derechos reservados." },
+    "privacy": {
+      "title": "Aviso de Privacidad",
+      "draft": "Borrador para revisión del propietario. Los datos marcados como [PENDIENTE] deben completarse antes de publicar.",
+      "updated": "Última actualización: [PENDIENTE]",
+      "back": "Volver a Contacto",
+      "sections": [
+        { "h": "1. Responsable", "p": ["GeoDisIA (razón social: [PENDIENTE]), con domicilio en [PENDIENTE], es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.", "Contacto para temas de privacidad: ventas@geodisia.com · 442 181 49 95."] },
+        { "h": "2. Datos que recabamos en este sitio", "p": ["Mediante el formulario de contacto: nombre, correo electrónico, teléfono, servicio de interés y el mensaje que nos envíes. No solicitamos datos sensibles ni acceso a la ubicación de tu dispositivo al visitar este sitio."] },
+        { "h": "3. Finalidades", "p": ["Usamos los datos del formulario para responder tu solicitud, orientarte sobre nuestros servicios y dar seguimiento comercial a tu consulta. [PENDIENTE: confirmar si existen finalidades secundarias, como envío de información promocional, y el mecanismo para negarse.]"] },
+        { "h": "4. Ubicación durante servicios contratados", "p": ["El tratamiento de datos de ubicación de vehículos, personas o mascotas ocurre únicamente dentro de un servicio contratado y se rige por un aviso y condiciones específicos que se entregan al contratar. [PENDIENTE: documento aplicable.] En el caso de personas, la ubicación se comparte de manera acordada."] },
+        { "h": "5. Derechos ARCO y revocación", "p": ["Puedes solicitar el Acceso, Rectificación, Cancelación u Oposición al tratamiento de tus datos, así como revocar tu consentimiento, escribiendo a ventas@geodisia.com con tu nombre, medio para comunicarte la respuesta, documento que acredite tu identidad y la descripción clara de tu solicitud. Plazos de respuesta: [PENDIENTE, conforme a la ley]."] },
+        { "h": "6. Limitación del uso o divulgación", "p": ["Puedes solicitar limitar el uso o divulgación de tus datos por el mismo medio indicado para los derechos ARCO. [PENDIENTE: indicar si se usará algún listado de exclusión propio.]"] },
+        { "h": "7. Transferencias", "p": ["No transferimos tus datos a terceros sin tu consentimiento, salvo en los casos previstos por la ley. [PENDIENTE: listar proveedores que procesan datos por cuenta de GeoDisIA, por ejemplo el servicio de correo o alojamiento.]"] },
+        { "h": "8. Cookies y conservación", "p": ["Este sitio guarda únicamente tu preferencia de idioma en una cookie técnica (geodisia_lang) durante un año; no usamos cookies de publicidad ni de analítica. Conservamos los datos del formulario durante el tiempo necesario para atender tu solicitud: [PENDIENTE: plazo]."] },
+        { "h": "9. Cambios al aviso", "p": ["Cualquier cambio a este aviso se publicará en esta misma página, indicando la fecha de la última actualización."] }
+      ]
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "GeoDisIA | GPS tracking for cargo, cars, motorcycles, people and pets",
+      "description": "GeoDisIA provides GPS tracking for cargo transport, cars, motorcycles, people and pets. Request information from an advisor.",
+      "privacyTitle": "Privacy Policy | GeoDisIA",
+      "privacyDescription": "GeoDisIA privacy policy: data we process, purposes and how to exercise your ARCO rights."
+    },
+    "nav": { "home": "Home", "services": "Services", "benefits": "Benefits", "contact": "Contact", "cta": "Request information", "menu": "Open menu", "close": "Close menu", "lang": "Language", "skip": "Skip to content", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege. (Locate. Analyze. Protect.)" },
+    "slogan": "Locate. Analyze. Protect.",
+    "hero": {
+      "eyebrow": "GPS tracking",
+      "title": "GPS tracking for your business and your everyday life",
+      "text": "Know where your vehicles are, stay connected with your loved ones on the move and make it easier to locate your pets with GeoDisIA.",
+      "primary": "Talk to an advisor",
+      "secondary": "Explore services",
+      "imgAlt": "Aerial view of a highway interchange with vehicle light trails at dusk"
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "Tracking solutions for every need",
+      "cta": "Request information",
+      "note": "Illustrative images.",
+      "items": {
+        "carga": { "title": "GPS for cargo transport", "text": "Follow the location of your units and gain greater visibility of their routes. Makes transport coordination easier and reduces the time spent confirming where a unit is.", "alt": "Semi-truck driving on a highway at sunrise" },
+        "auto": { "title": "GPS for cars", "text": "Check your car's location and keep a reference of its trips. A practical way to have more control and peace of mind every day.", "alt": "Car parked on a city street at dusk" },
+        "moto": { "title": "GPS for motorcycles", "text": "Know where your motorcycle is and follow its routes, for both personal mobility and work activities.", "alt": "Motorcyclist riding on an urban road" },
+        "personas": { "title": "GPS for people", "text": "Makes it easier to locate and accompany people through location information shared by agreement. Supports coordination with family members and caregivers.", "alt": "Mother and son walking hand in hand in a park" },
+        "mascotas": { "title": "GPS for pets", "text": "Get a location reference for your pet to accompany its walks and make it easier to find if it wanders off. Extra help for its care.", "alt": "Golden retriever running on the grass" }
+      }
+    },
+    "benefits": {
+      "eyebrow": "Benefits",
+      "title": "Location information that supports your decisions",
+      "items": [
+        { "title": "Greater visibility", "text": "Check the location of what matters to you from one place." },
+        { "title": "Better coordination", "text": "Plan routes and activities with location information at hand." },
+        { "title": "Less time confirming", "text": "Cut down on calls and messages to find out where a vehicle is." },
+        { "title": "More peace of mind", "text": "Accompany the trips of people and pets with more confidence." }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Let's talk about your tracking solution",
+      "text": "Tell us what you need to locate. Our team will guide you to the GeoDisIA service that best fits your case.",
+      "emailLabel": "Email", "phoneLabel": "Phone", "webLabel": "Website",
+      "form": {
+        "name": "Name", "email": "Email", "phone": "Phone", "service": "Service of interest", "servicePlaceholder": "Select a service", "message": "Message",
+        "privacy": "We will use your data only to respond to your request. See our", "privacyLink": "Privacy Policy",
+        "submit": "Send request", "sending": "Sending…",
+        "success": "Thank you. We received your request and an advisor will contact you.",
+        "failure": "We couldn't send your request right now. Please reach us directly by email, phone or WhatsApp.",
+        "notConfigured": "Form delivery is not configured yet. Please reach us directly by email, phone or WhatsApp.",
+        "errors": { "name": "Enter your name.", "email": "Enter a valid email.", "phone": "Enter a valid phone number (at least 10 digits).", "service": "Select a service.", "message": "Write a message of at least 10 characters.", "spam": "We couldn't validate the submission. Please try again.", "rate": "You've sent several requests. Please try again later." }
+      }
+    },
+    "whatsapp": { "label": "Message us on WhatsApp", "message": "Hello, I would like information about GeoDisIA GPS tracking services." },
+    "footer": { "services": "Services", "contact": "Contact", "privacy": "Privacy Policy", "rights": "All rights reserved." },
+    "privacy": {
+      "title": "Privacy Policy",
+      "draft": "Draft for owner review. Items marked [PENDING] must be completed before publishing.",
+      "updated": "Last updated: [PENDING]",
+      "back": "Back to Contact",
+      "sections": [
+        { "h": "1. Data controller", "p": ["GeoDisIA (legal name: [PENDING]), located at [PENDING], is responsible for processing your personal data under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties.", "Privacy contact: ventas@geodisia.com · 442 181 49 95."] },
+        { "h": "2. Data collected on this website", "p": ["Through the contact form: name, email, phone, service of interest and the message you send us. We do not request sensitive data or access to your device's location when you visit this website."] },
+        { "h": "3. Purposes", "p": ["We use form data to respond to your request, advise you about our services and follow up on your inquiry. [PENDING: confirm whether there are secondary purposes, such as promotional information, and the opt-out mechanism.]"] },
+        { "h": "4. Location during contracted services", "p": ["Location data of vehicles, people or pets is processed only within a contracted service and is governed by a specific notice and terms provided at signup. [PENDING: applicable document.] For people, location is shared by agreement."] },
+        { "h": "5. ARCO rights and withdrawal", "p": ["You may request Access, Rectification, Cancellation or Opposition to the processing of your data, and withdraw your consent, by writing to ventas@geodisia.com with your name, a way to send you the response, proof of identity and a clear description of your request. Response times: [PENDING, as set by law]."] },
+        { "h": "6. Limiting use or disclosure", "p": ["You may ask to limit the use or disclosure of your data through the same channel used for ARCO rights. [PENDING: state whether an internal exclusion list will be used.]"] },
+        { "h": "7. Transfers", "p": ["We do not transfer your data to third parties without your consent, except as provided by law. [PENDING: list providers that process data on GeoDisIA's behalf, e.g. email or hosting services.]"] },
+        { "h": "8. Cookies and retention", "p": ["This website only stores your language preference in a technical cookie (geodisia_lang) for one year; we do not use advertising or analytics cookies. We keep form data for as long as needed to handle your request: [PENDING: period]."] },
+        { "h": "9. Changes to this notice", "p": ["Any changes to this notice will be published on this page, showing the date of the last update."] }
+      ]
+    }
+  }
+}
