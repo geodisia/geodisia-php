@@ -2,8 +2,9 @@
 declare(strict_types=1);
 
 // ---- Sesión segura ----
+ini_set('session.gc_maxlifetime', '604800');
 session_set_cookie_params([
-    'lifetime' => 0, 'path' => '/', 'secure' => !empty($_SERVER['HTTPS']),
+    'lifetime' => 604800, 'path' => '/', 'secure' => !empty($_SERVER['HTTPS']),
     'httponly' => true, 'samesite' => 'Lax',
 ]);
 session_start();
@@ -34,6 +35,6 @@ function e(?string $s): string { return htmlspecialchars((string) $s, ENT_QUOTES
 function url(string $path, string $lang, string $hash = ''): string {
     return $path . '?lang=' . $lang . ($hash !== '' ? '#' . $hash : '');
 }
-function wa_link(string $msg): string { return 'https://wa.me/524421814995?text=' . rawurlencode($msg); }
+function wa_link(string $msg): string { return 'https://wa.me/524426794874?text=' . rawurlencode($msg); }
 
 if (empty($_SESSION['csrf'])) { $_SESSION['csrf'] = bin2hex(random_bytes(32)); }

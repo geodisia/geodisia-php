@@ -48,6 +48,8 @@
       email: !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email')),
       phone: (function (d) { return d.length < 10 || d.length > 15; })(v('phone').replace(/\D/g, '')),
       service: !v('service'),
+      devices: !v('devices'),
+      contact_pref: !v('contact_pref'),
       message: v('message').length < 10
     };
     var first = null;
@@ -61,9 +63,17 @@
     status.innerHTML = '';
     if (!validate()) return;
     btn.disabled = true; btn.textContent = form.dataset.sending;
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'X-Requested-With': 'fetch' } })
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      credentials: 'same-origin',
+      headers: { 'X-Requested-With': 'fetch' }
+    })
       .then(function (r) { return r.json().catch(function () { return { status: 'error' }; }); })
       .then(function (data) {
+        if (data.csrf && form.elements['csrf']) form.elements['csrf'].value = data.csrf;
+        if (data.ts && form.elements['ts']) form.elements['ts'].value = data.ts;
+
         if (data.status === 'ok') {
           status.appendChild(document.getElementById('gd-tpl-ok').content.cloneNode(true));
           form.reset();

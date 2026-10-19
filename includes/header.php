@@ -30,7 +30,7 @@ $base = rtrim((string) ($CONFIG['site_url'] ?? 'https://www.geodisia.com'), '/')
 <header class="gd-header">
   <div class="gd-container gd-header__inner">
     <a href="<?= e(url('index.php', $lang)) ?>" class="gd-logo">
-      <img src="assets/img/LogoHorizontalBlanco.webp" alt="<?= e($t['nav']['logoAlt']) ?>" width="143" height="52">
+      <img src="assets/img/LogoHorizontalBlanco.webp" alt="<?= e($t['nav']['logoAlt']) ?>" width="170" height="62">
     </a>
     <button class="gd-burger" type="button" aria-expanded="false" aria-controls="gd-nav"
             aria-label="<?= e($t['nav']['menu']) ?>" data-label-open="<?= e($t['nav']['menu']) ?>" data-label-close="<?= e($t['nav']['close']) ?>"><span></span></button>
@@ -38,6 +38,8 @@ $base = rtrim((string) ($CONFIG['site_url'] ?? 'https://www.geodisia.com'), '/')
       <ul class="gd-nav__links">
         <li><a href="<?= e(url('index.php', $lang, 'inicio')) ?>"><?= e($t['nav']['home']) ?></a></li>
         <li><a href="<?= e(url('index.php', $lang, 'servicios')) ?>"><?= e($t['nav']['services']) ?></a></li>
+        <li><a href="<?= e(url('index.php', $lang, 'plataforma')) ?>"><?= e($t['nav']['platform']) ?></a></li>
+        <li><a href="<?= e(url('index.php', $lang, 'cobertura')) ?>"><?= e($t['nav']['coverage']) ?></a></li>
         <li><a href="<?= e(url('index.php', $lang, 'beneficios')) ?>"><?= e($t['nav']['benefits']) ?></a></li>
         <li><a href="<?= e(url('index.php', $lang, 'contacto')) ?>"><?= e($t['nav']['contact']) ?></a></li>
       </ul>

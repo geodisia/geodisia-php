@@ -20,9 +20,9 @@
         <h4><?= e($t['footer']['contact']) ?></h4>
         <ul>
           <li><a href="mailto:ventas@geodisia.com">ventas@geodisia.com</a></li>
-          <li><a href="tel:+524421814995">442 181 49 95</a></li>
+          <li><a href="tel:+524426794874">442 679 48 74</a></li>
           <li><a href="https://www.geodisia.com" target="_blank" rel="noopener">www.geodisia.com</a></li>
-          <li><a href="<?= e(wa_link($t['whatsapp']['message'])) ?>" target="_blank" rel="noopener">WhatsApp: +52 442 181 49 95</a></li>
+          <li><a href="<?= e(wa_link($t['whatsapp']['message'])) ?>" target="_blank" rel="noopener">WhatsApp: +52 442 679 48 74</a></li>
           <li><a href="<?= e(url('privacidad.php', $lang)) ?>"><?= e($t['footer']['privacy']) ?></a></li>
         </ul>
       </div>

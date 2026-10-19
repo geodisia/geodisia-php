@@ -6,7 +6,7 @@
       "privacyTitle": "Aviso de Privacidad | GeoDisIA",
       "privacyDescription": "Aviso de privacidad de GeoDisIA: datos que tratamos, finalidades y cómo ejercer tus derechos ARCO."
     },
-    "nav": { "home": "Inicio", "services": "Servicios", "benefits": "Beneficios", "contact": "Contacto", "cta": "Solicitar información", "menu": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "skip": "Saltar al contenido", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege." },
+    "nav": { "home": "Inicio", "services": "Servicios", "platform": "Plataforma", "coverage": "Cobertura", "benefits": "Beneficios", "contact": "Contacto", "cta": "Solicitar información", "menu": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "skip": "Saltar al contenido", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege." },
     "slogan": "Localiza. Analiza. Protege.",
     "hero": {
       "eyebrow": "Rastreo GPS",
@@ -29,6 +29,122 @@
         "mascotas": { "title": "GPS para mascotas", "text": "Obtén una referencia de ubicación de tu mascota para acompañar sus paseos y facilitar su búsqueda si se aleja. Una ayuda adicional para su cuidado.", "alt": "Perro golden retriever corriendo en el pasto" }
       }
     },
+    "platform": {
+      "eyebrow": "Plataforma Web y App Móvil",
+      "title": "Control total desde tu computadora, Android e iOS",
+      "text": "Gestiona y supervisa tus unidades desde cualquier navegador o descarga nuestra aplicación móvil nativa para smartphones y tablets Android e iOS. Todo sincronizado en tiempo real.",
+      "channels": [
+        { "key": "web", "title": "Plataforma Web", "badge": "Acceso Web", "desc": "Compatible con Chrome, Safari, Edge y Firefox sin instalar software pesado." },
+        { "key": "android", "title": "App para Android", "badge": "Google Play", "desc": "Monitoreo en vivo, notificaciones push al instante y mapa táctil de alta respuesta." },
+        { "key": "apple", "title": "App para iOS", "badge": "App Store", "desc": "Experiencia nativa optimizada para iPhone y iPad con alertas prioritarias." }
+      ],
+      "features": [
+        {
+          "key": "realtime",
+          "title": "Posicionamiento en tiempo real",
+          "tag": "Segundo a segundo",
+          "text": "Visualiza la ubicación precisa de tus vehículos sobre mapas de alta definición con actualización en vivo, velocidad, rumbo y estado de tráfico."
+        },
+        {
+          "key": "vehicles",
+          "title": "Control de vehículos",
+          "tag": "Gestión de flota",
+          "text": "Organiza vehículos por placas y marca. Monitorea estado de ignición (encendido/apagado), odómetro y registro de mantenimiento."
+        },
+        {
+          "key": "devices",
+          "title": "Control de dispositivos",
+          "tag": "Telemetría & Hardware",
+          "text": "Supervisa el estado técnico de cada GPS: nivel de batería de respaldo, calidad de señal celular/satélite, estado de conexión y sensores integrados."
+        },
+        {
+          "key": "alerts",
+          "title": "Alertas inteligentes configurables",
+          "tag": "Push · SMS · Correo",
+          "text": "Recibe avisos inmediatos ante eventos críticos: exceso de velocidad, botón de pánico SOS, desconexión de batería, encendido no autorizado, movimiento sospechoso o remolque."
+        },
+        {
+          "key": "geofences",
+          "title": "Definición de geocercas",
+          "tag": "Zonas & Corredores",
+          "text": "Delimita zonas seguras poligonales, circulares y rutas autorizadas. Recibe notificaciones automáticas en el momento exacto en que una unidad entra o sale."
+        },
+        {
+          "key": "history",
+          "title": "Historial de posiciones GPS",
+          "tag": "Reproducción interactiva",
+          "text": "Reproduce recorridos históricos paso a paso con animación visual, consulta tiempos de parada, velocidades alcanzadas y exporta datos para auditoría."
+        },
+        {
+          "key": "commands",
+          "title": "Envío de comandos a dispositivos",
+          "tag": "Acciones remotas",
+          "text": "Ejecuta comandos seguros a distancia: paro de motor / corte de combustible preventivo, reactivación de motor, petición de posición y reinicio del equipo."
+        },
+        {
+          "key": "reports",
+          "title": "Reportes de investigación y diagnóstico",
+          "tag": "Analítica operativa",
+          "text": "Genera análisis completos de kilómetros recorridos, horas de motor, hábitos de conducción, paradas y diagnóstico de telemetría para tomar mejores decisiones."
+        },
+        {
+          "key": "users",
+          "title": "Control y gestión de usuarios por plan",
+          "tag": "Roles y permisos",
+          "text": "Administra múltiples usuarios con niveles de acceso diferenciados (administrador, supervisor, monitorista) y asignación de unidades según el plan contratado."
+        }
+      ]
+    },
+    "integrations": {
+      "eyebrow": "Integraciones",
+      "title": "Conéctate con cualquier sistema",
+      "text": "GeoDisIA puede integrarse con la plataforma que ya usas. Sin importar la tecnología, tu equipo puede recibir o consultar posiciones GPS directamente desde tus propias herramientas.",
+      "modes": [
+        {
+          "tag": "Modo Push",
+          "title": "Enviamos posiciones a tu sistema",
+          "text": "Configuramos el envío automático de coordenadas GPS a tu plataforma o servidor en tiempo real. Compatible con webhooks, MQTT, sockets y protocolos personalizados.",
+          "items": ["Webhooks HTTP / HTTPS", "MQTT broker propio", "WebSockets en tiempo real", "Protocolos personalizados"]
+        },
+        {
+          "tag": "Modo Pull",
+          "title": "Tu sistema consulta nuestros servicios",
+          "text": "Exponemos endpoints REST o WebSocket para que tu aplicación consulte posiciones GPS cuando lo necesite. Integra el rastreo en tu ERP, TMS o app sin cambiar tu infraestructura.",
+          "items": ["API REST con autenticación segura", "Consulta histórica de recorridos", "Filtros por unidad, fecha y zona", "Respuestas en JSON / GeoJSON"]
+        }
+      ],
+      "cta": "Hablar con un asesor técnico"
+    },
+    "coverage": {
+      "eyebrow": "Cobertura sin fronteras",
+      "title": "Rastreo GPS continuo en México y Estados Unidos",
+      "text": "Nuestros dispositivos cuentan con SIM multicarrier inteligente que se enlaza automáticamente a las redes celulares líderes en ambos países. Mantén la visibilidad de tus vehículos, cargas y seres queridos sin interrupciones ni costos sorpresa al cruzar la frontera.",
+      "stats": [
+        { "val": "2 Países", "label": "México y Estados Unidos" },
+        { "val": "Multi-Carrier", "label": "Conexión a las redes líderes" },
+        { "val": "0 Interrupciones", "label": "Roaming automático en frontera" }
+      ],
+      "badges": [
+        {
+          "country": "México",
+          "flag": "🇲🇽",
+          "operator": "Red Telcel / AT&T",
+          "desc": "Conectividad robusta en las 32 entidades federativas, principales autopistas federales, puertos y zonas industriales."
+        },
+        {
+          "country": "Cruce Fronterizo",
+          "flag": "🔄",
+          "operator": "Roaming Automático",
+          "desc": "Transición transparente e inmediata entre redes celulares en aduanas y pasos internacionales, sin pérdida de señal."
+        },
+        {
+          "country": "Estados Unidos",
+          "flag": "🇺🇸",
+          "operator": "Red T-Mobile / AT&T / Verizon",
+          "desc": "Rastreo activo a lo largo de autopistas interestatales, centros logísticos y corredores comerciales norteamericanos."
+        }
+      ]
+    },
     "benefits": {
       "eyebrow": "Beneficios",
       "title": "Información de ubicación que facilita tus decisiones",
@@ -45,32 +161,103 @@
       "text": "Cuéntanos qué necesitas localizar. Nuestro equipo te orientará sobre el servicio de GeoDisIA que mejor se adapte a tu caso.",
       "emailLabel": "Correo", "phoneLabel": "Teléfono", "webLabel": "Sitio web",
       "form": {
-        "name": "Nombre", "email": "Correo", "phone": "Teléfono", "service": "Servicio de interés", "servicePlaceholder": "Selecciona un servicio", "message": "Mensaje",
+        "name": "Nombre", "email": "Correo", "phone": "Teléfono (con WhatsApp)", "phonePlaceholder": "10 dígitos con WhatsApp activo",
+        "contactPref": "¿Cómo prefieres que te contactemos?", "contactPrefPlaceholder": "Selecciona un medio de contacto",
+        "contactPrefOptions": { "whatsapp": "WhatsApp", "llamada": "Llamada telefónica" },
+        "service": "Servicio de interés", "servicePlaceholder": "Selecciona un servicio",
+        "devices": "Cantidad de dispositivos", "devicesPlaceholder": "Selecciona un rango",
+        "devicesOptions": ["1 – 5", "6 – 10", "11 – 20", "21 – 50", "51 – 100", "101+"],
+        "message": "Mensaje",
         "privacy": "Usaremos tus datos únicamente para responder a tu solicitud. Consulta nuestro", "privacyLink": "Aviso de Privacidad",
         "submit": "Enviar solicitud", "sending": "Enviando…",
-        "success": "Gracias. Recibimos tu solicitud y un asesor se pondrá en contacto contigo.",
+        "success": "La información se envió con éxito. Pronto un asesor se pondrá en contacto contigo.",
         "failure": "No pudimos enviar tu solicitud en este momento. Escríbenos directamente por correo, teléfono o WhatsApp.",
         "notConfigured": "El envío del formulario aún no está configurado. Escríbenos directamente por correo, teléfono o WhatsApp.",
-        "errors": { "name": "Escribe tu nombre.", "email": "Escribe un correo válido.", "phone": "Escribe un teléfono válido (al menos 10 dígitos).", "service": "Selecciona un servicio.", "message": "Escribe un mensaje de al menos 10 caracteres.", "spam": "No pudimos validar el envío. Intenta de nuevo.", "rate": "Has enviado varias solicitudes. Intenta más tarde." }
+        "errors": { "name": "Escribe tu nombre.", "email": "Escribe un correo válido.", "phone": "Escribe un teléfono válido con WhatsApp (al menos 10 dígitos).", "contact_pref": "Selecciona cómo prefieres que te contactemos.", "service": "Selecciona un servicio.", "devices": "Selecciona la cantidad de dispositivos.", "message": "Escribe un mensaje de al menos 10 caracteres.", "spam": "No pudimos validar el envío. Intenta de nuevo.", "rate": "Has enviado varias solicitudes. Intenta más tarde." }
       }
+    },
+    "trust": {
+      "eyebrow": "Tu compra protegida",
+      "items": [
+        { "icon": "warranty", "title": "1 año de garantía", "text": "Todos nuestros dispositivos GPS tienen 1 año de garantía por defectos de fabricación. Si falla el equipo, lo resolvemos." },
+        { "icon": "coverage", "title": "Cobertura México y EE. UU.", "text": "Dispositivos equipados con SIM multicarrier para operar con roaming automático continuo en ambos países." },
+        { "icon": "support",  "title": "Soporte incluido",   "text": "Nuestro equipo te acompaña en la instalación y en el uso diario del servicio, sin costo adicional." },
+        { "icon": "nolock",  "title": "Sin permanencia",    "text": "Accede al servicio de rastreo sin compromisos de contrato a largo plazo. Tú decides cuándo y cómo usarlo." }
+      ]
     },
     "whatsapp": { "label": "Escríbenos por WhatsApp", "message": "Hola, me interesa conocer los servicios de rastreo GPS de GeoDisIA." },
     "footer": { "services": "Servicios", "contact": "Contacto", "privacy": "Políticas de Privacidad", "rights": "Todos los derechos reservados." },
     "privacy": {
       "title": "Aviso de Privacidad",
-      "draft": "Borrador para revisión del propietario. Los datos marcados como [PENDIENTE] deben completarse antes de publicar.",
-      "updated": "Última actualización: [PENDIENTE]",
+      "updated": "Última actualización: 19 de Octubre de 2026",
       "back": "Volver a Contacto",
       "sections": [
-        { "h": "1. Responsable", "p": ["GeoDisIA (razón social: [PENDIENTE]), con domicilio en [PENDIENTE], es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.", "Contacto para temas de privacidad: ventas@geodisia.com · 442 181 49 95."] },
-        { "h": "2. Datos que recabamos en este sitio", "p": ["Mediante el formulario de contacto: nombre, correo electrónico, teléfono, servicio de interés y el mensaje que nos envíes. No solicitamos datos sensibles ni acceso a la ubicación de tu dispositivo al visitar este sitio."] },
-        { "h": "3. Finalidades", "p": ["Usamos los datos del formulario para responder tu solicitud, orientarte sobre nuestros servicios y dar seguimiento comercial a tu consulta. [PENDIENTE: confirmar si existen finalidades secundarias, como envío de información promocional, y el mecanismo para negarse.]"] },
-        { "h": "4. Ubicación durante servicios contratados", "p": ["El tratamiento de datos de ubicación de vehículos, personas o mascotas ocurre únicamente dentro de un servicio contratado y se rige por un aviso y condiciones específicos que se entregan al contratar. [PENDIENTE: documento aplicable.] En el caso de personas, la ubicación se comparte de manera acordada."] },
-        { "h": "5. Derechos ARCO y revocación", "p": ["Puedes solicitar el Acceso, Rectificación, Cancelación u Oposición al tratamiento de tus datos, así como revocar tu consentimiento, escribiendo a ventas@geodisia.com con tu nombre, medio para comunicarte la respuesta, documento que acredite tu identidad y la descripción clara de tu solicitud. Plazos de respuesta: [PENDIENTE, conforme a la ley]."] },
-        { "h": "6. Limitación del uso o divulgación", "p": ["Puedes solicitar limitar el uso o divulgación de tus datos por el mismo medio indicado para los derechos ARCO. [PENDIENTE: indicar si se usará algún listado de exclusión propio.]"] },
-        { "h": "7. Transferencias", "p": ["No transferimos tus datos a terceros sin tu consentimiento, salvo en los casos previstos por la ley. [PENDIENTE: listar proveedores que procesan datos por cuenta de GeoDisIA, por ejemplo el servicio de correo o alojamiento.]"] },
-        { "h": "8. Cookies y conservación", "p": ["Este sitio guarda únicamente tu preferencia de idioma en una cookie técnica (geodisia_lang) durante un año; no usamos cookies de publicidad ni de analítica. Conservamos los datos del formulario durante el tiempo necesario para atender tu solicitud: [PENDIENTE: plazo]."] },
-        { "h": "9. Cambios al aviso", "p": ["Cualquier cambio a este aviso se publicará en esta misma página, indicando la fecha de la última actualización."] }
+        {
+          "h": "1. Responsable del tratamiento de sus datos",
+          "p": [
+            "Gerardo García Ortiz (nombre comercial: GeoDisIA), con domicilio en Cto. Puerta del Sol 401-65, Ciudad del Sol, Querétaro, Qro., es el responsable del tratamiento y protección de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).",
+            "Para cualquier duda, aclaración o ejercicio de derechos relacionados con su privacidad, puede comunicarse a nuestro correo especializado: legal@geodisia.com o al teléfono 442 679 48 74."
+          ]
+        },
+        {
+          "h": "2. Datos que recabamos en este sitio",
+          "p": [
+            "A través de nuestro formulario de contacto recabamos los siguientes datos personales: nombre completo, correo electrónico, teléfono con WhatsApp, medio de contacto preferido (WhatsApp o llamada telefónica), servicio de interés, cantidad estimada de dispositivos y el mensaje o consulta que decida enviarnos.",
+            "En este sitio web no solicitamos datos personales sensibles ni tenemos acceso a la ubicación geográfica de su dispositivo por el simple hecho de navegar en él."
+          ]
+        },
+        {
+          "h": "3. Finalidades del tratamiento",
+          "p": [
+            "Los datos personales recabados se utilizarán con la finalidad principal de atender sus consultas, brindarle asesoría sobre nuestras soluciones de rastreo satelital y dar seguimiento a su solicitud comercial.",
+            "La forma de contacto se realiza estrictamente de acuerdo con el medio seleccionado por usted (vía WhatsApp o llamada telefónica). Asimismo, usted tiene en todo momento el derecho de rechazar dicha comunicación o manifestar su negativa para el seguimiento comercial notificándonoslo por cualquiera de nuestros canales de contacto."
+          ]
+        },
+        {
+          "h": "4. Ubicación durante servicios contratados",
+          "p": [
+            "El tratamiento y monitoreo de datos de ubicación geográfica (GPS) respecto de vehículos, personas o mascotas opera exclusivamente en el marco de la prestación de un servicio formalmente contratado.",
+            "Al momento de la contratación, se hace entrega al cliente del documento denominado \"Confidencialidad de Datos de Ubicación\", en el cual se establecen detalladamente los mecanismos y estándares de seguridad técnica aplicados a la información de localización, los plazos de almacenamiento y retención de historiales de posición, así como las políticas y condiciones estrictas bajo las cuales se prohíbe compartir o transferir dicha información fuera del procesamiento central del sistema."
+          ]
+        },
+        {
+          "h": "5. Derechos ARCO y revocación del consentimiento",
+          "p": [
+            "Usted tiene derecho a conocer qué datos personales tenemos de usted, para qué los utilizamos y las condiciones del uso que les damos (Acceso). Asimismo, es su derecho solicitar la corrección de su información personal en caso de que esté desactualizada, sea inexacta o incompleta (Rectificación); que la eliminemos de nuestros registros cuando considere que no está siendo utilizada conforme a los principios y deberes aplicables (Cancelación); así como oponerse al uso de sus datos para fines específicos (Oposición).",
+            "Para el ejercicio de cualquiera de sus derechos ARCO o para revocar el consentimiento previamente otorgado, deberá enviar su solicitud al correo legal@geodisia.com. Su solicitud será atendida en un plazo de 15 a 20 días hábiles, comunicándole la determinación correspondiente por correo electrónico.",
+            "Para facilitarle este proceso, ponemos a su disposición el formato oficial descargable que puede llenar y adjuntar a su solicitud:"
+          ],
+          "download": {
+            "url": "docs/solicitud-derechos-arco.pdf",
+            "label": "Descargar formato oficial de solicitud de Derechos ARCO (PDF)"
+          }
+        },
+        {
+          "h": "6. Limitación del uso o divulgación de sus datos",
+          "p": [
+            "Usted puede solicitar limitar el uso o divulgación de sus datos personales enviando un correo a legal@geodisia.com. A solicitud del titular, sus datos serán inscritos de manera inmediata en nuestra \"Lista de Exclusión GeoDisIA\", garantizando que su información no sea utilizada para fines de prospección comercial ni mercadotecnia no deseada."
+          ]
+        },
+        {
+          "h": "7. Transferencias de datos",
+          "p": [
+            "GeoDisIA no realiza transferencias de sus datos personales a terceros sin su consentimiento, salvo las excepciones expresamente contempladas en el artículo 37 de la LFPDPPP.",
+            "En el ámbito de la plataforma GPS, únicamente se comparten datos mediante APIs de consulta o reenvío automatizado de posiciones hacia sistemas externos que hayan sido expresa y previamente autorizados o solicitados por el propio cliente."
+          ]
+        },
+        {
+          "h": "8. Cookies y conservación de datos",
+          "p": [
+            "Este sitio web guarda únicamente su preferencia de idioma en una cookie técnica esencial (geodisia_lang) durante un año; no utilizamos cookies de publicidad ni de analítica invasiva.",
+            "Los datos recabados mediante el formulario de contacto se conservan durante el tiempo que subsista la relación de consulta, asesoría o el vínculo comercial entre las partes. Una vez concluida la relación comercial o atendida su solicitud, los datos son debidamente eliminados o bloqueados de nuestros registros."
+          ]
+        },
+        {
+          "h": "9. Cambios al aviso de privacidad",
+          "p": [
+            "Cualquier cambio o actualización a este aviso de privacidad se publicará directamente en esta página, indicando al inicio la fecha de la última actualización."
+          ]
+        }
       ]
     }
   },
@@ -81,7 +268,7 @@
       "privacyTitle": "Privacy Policy | GeoDisIA",
       "privacyDescription": "GeoDisIA privacy policy: data we process, purposes and how to exercise your ARCO rights."
     },
-    "nav": { "home": "Home", "services": "Services", "benefits": "Benefits", "contact": "Contact", "cta": "Request information", "menu": "Open menu", "close": "Close menu", "lang": "Language", "skip": "Skip to content", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege. (Locate. Analyze. Protect.)" },
+    "nav": { "home": "Home", "services": "Services", "platform": "Platform", "coverage": "Coverage", "benefits": "Benefits", "contact": "Contact", "cta": "Request information", "menu": "Open menu", "close": "Close menu", "lang": "Language", "skip": "Skip to content", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege. (Locate. Analyze. Protect.)" },
     "slogan": "Locate. Analyze. Protect.",
     "hero": {
       "eyebrow": "GPS tracking",
@@ -104,6 +291,122 @@
         "mascotas": { "title": "GPS for pets", "text": "Get a location reference for your pet to accompany its walks and make it easier to find if it wanders off. Extra help for its care.", "alt": "Golden retriever running on the grass" }
       }
     },
+    "platform": {
+      "eyebrow": "Web Platform & Mobile App",
+      "title": "Total control from your computer, Android and iOS",
+      "text": "Manage and supervise your units from any browser or download our native mobile app for Android and iOS smartphones and tablets. Everything synchronized in real time.",
+      "channels": [
+        { "key": "web", "title": "Web Platform", "badge": "Web Access", "desc": "Compatible with Chrome, Safari, Edge, and Firefox with zero software installation." },
+        { "key": "android", "title": "Android App", "badge": "Google Play", "desc": "Live tracking, instant push notifications, and high-performance interactive map." },
+        { "key": "apple", "title": "iOS App", "badge": "App Store", "desc": "Native experience optimized for iPhone and iPad with priority security alerts." }
+      ],
+      "features": [
+        {
+          "key": "realtime",
+          "title": "Real-time positioning",
+          "tag": "Second by second",
+          "text": "View precise unit location on high-resolution maps with live updates, speed, heading, and live traffic status."
+        },
+        {
+          "key": "vehicles",
+          "title": "Vehicle & fleet management",
+          "tag": "Fleet control",
+          "text": "Organize vehicles by plate and model. Monitor ignition state (engine on/off), odometer, and service logs."
+        },
+        {
+          "key": "devices",
+          "title": "Device health & monitoring",
+          "tag": "Hardware & Sensors",
+          "text": "Supervise technical status of each GPS tracker: backup battery level, cellular/satellite signal quality, connection, and sensors."
+        },
+        {
+          "key": "alerts",
+          "title": "Configurable smart alerts",
+          "tag": "Push · SMS · Email",
+          "text": "Instant notifications for critical triggers: speeding, panic SOS button, battery disconnect, unauthorized ignition, or towing."
+        },
+        {
+          "key": "geofences",
+          "title": "Geofence boundary setup",
+          "tag": "Safe zones & routes",
+          "text": "Draw polygonal, circular geofences, and authorized route corridors. Receive automated triggers upon zone entry and exit."
+        },
+        {
+          "key": "history",
+          "title": "GPS position history & playback",
+          "tag": "Interactive playback",
+          "text": "Replay historical routes step-by-step with visual playback, review stop durations, recorded speeds, and export data for audits."
+        },
+        {
+          "key": "commands",
+          "title": "Remote command dispatch",
+          "tag": "Remote actions",
+          "text": "Execute secure remote actions: preventive engine cutoff / fuel shutoff, engine restart, locate ping, and hardware reboot."
+        },
+        {
+          "key": "reports",
+          "title": "Diagnostic & investigation reports",
+          "tag": "Operational analytics",
+          "text": "Generate comprehensive reports on mileage, engine hours, driving behavior, idling periods, and diagnostic telemetry."
+        },
+        {
+          "key": "users",
+          "title": "Multi-user management by plan",
+          "tag": "Roles & permissions",
+          "text": "Manage multiple user accounts with tiered access levels (administrator, supervisor, operator) and vehicle group assignment."
+        }
+      ]
+    },
+    "integrations": {
+      "eyebrow": "Integrations",
+      "title": "Connect with any system",
+      "text": "GeoDisIA can integrate with the platform you already use. Regardless of the technology, your team can receive or query GPS positions directly from your own tools.",
+      "modes": [
+        {
+          "tag": "Push mode",
+          "title": "We send positions to your system",
+          "text": "We configure automatic GPS coordinate delivery to your platform or server in real time. Compatible with webhooks, MQTT, sockets and custom protocols.",
+          "items": ["HTTP / HTTPS Webhooks", "Own MQTT broker", "Real-time WebSockets", "Custom protocols"]
+        },
+        {
+          "tag": "Pull mode",
+          "title": "Your system queries our services",
+          "text": "We expose REST or WebSocket endpoints so your application can query GPS positions whenever it needs to. Integrate tracking into your ERP, TMS or app without changing your infrastructure.",
+          "items": ["REST API with secure authentication", "Historical route queries", "Filters by unit, date and zone", "JSON / GeoJSON responses"]
+        }
+      ],
+      "cta": "Talk to a technical advisor"
+    },
+    "coverage": {
+      "eyebrow": "Borderless coverage",
+      "title": "Continuous GPS tracking in Mexico and the United States",
+      "text": "Our devices are equipped with smart multi-carrier SIMs that automatically connect to leading cellular networks in both countries. Keep complete visibility of your vehicles, cargo, and loved ones without dropouts or surprise costs at the border.",
+      "stats": [
+        { "val": "2 Countries", "label": "Mexico & United States" },
+        { "val": "Multi-Carrier", "label": "Top tier network connectivity" },
+        { "val": "0 Dropouts", "label": "Automatic roaming at border" }
+      ],
+      "badges": [
+        {
+          "country": "Mexico",
+          "flag": "🇲🇽",
+          "operator": "Telcel / AT&T Network",
+          "desc": "Reliable connectivity across all 32 federal states, major highways, maritime ports, and industrial corridors."
+        },
+        {
+          "country": "Border Crossing",
+          "flag": "🔄",
+          "operator": "Smart Roaming",
+          "desc": "Seamless and immediate network handoff across international customs checkpoints without signal dropouts."
+        },
+        {
+          "country": "United States",
+          "flag": "🇺🇸",
+          "operator": "T-Mobile / AT&T / Verizon Network",
+          "desc": "Active tracking along interstate highways, logistics hubs, and North American trade routes."
+        }
+      ]
+    },
     "benefits": {
       "eyebrow": "Benefits",
       "title": "Location information that supports your decisions",
@@ -120,32 +423,103 @@
       "text": "Tell us what you need to locate. Our team will guide you to the GeoDisIA service that best fits your case.",
       "emailLabel": "Email", "phoneLabel": "Phone", "webLabel": "Website",
       "form": {
-        "name": "Name", "email": "Email", "phone": "Phone", "service": "Service of interest", "servicePlaceholder": "Select a service", "message": "Message",
+        "name": "Name", "email": "Email", "phone": "Phone number (with WhatsApp)", "phonePlaceholder": "10 digits with active WhatsApp",
+        "contactPref": "How do you prefer to be contacted?", "contactPrefPlaceholder": "Select contact method",
+        "contactPrefOptions": { "whatsapp": "WhatsApp", "llamada": "Phone call" },
+        "service": "Service of interest", "servicePlaceholder": "Select a service",
+        "devices": "Number of devices", "devicesPlaceholder": "Select a range",
+        "devicesOptions": ["1 – 5", "6 – 10", "11 – 20", "21 – 50", "51 – 100", "101+"],
+        "message": "Message",
         "privacy": "We will use your data only to respond to your request. See our", "privacyLink": "Privacy Policy",
         "submit": "Send request", "sending": "Sending…",
-        "success": "Thank you. We received your request and an advisor will contact you.",
+        "success": "The information was sent successfully. An advisor will contact you shortly.",
         "failure": "We couldn't send your request right now. Please reach us directly by email, phone or WhatsApp.",
         "notConfigured": "Form delivery is not configured yet. Please reach us directly by email, phone or WhatsApp.",
-        "errors": { "name": "Enter your name.", "email": "Enter a valid email.", "phone": "Enter a valid phone number (at least 10 digits).", "service": "Select a service.", "message": "Write a message of at least 10 characters.", "spam": "We couldn't validate the submission. Please try again.", "rate": "You've sent several requests. Please try again later." }
+        "errors": { "name": "Enter your name.", "email": "Enter a valid email.", "phone": "Enter a valid phone number with WhatsApp (at least 10 digits).", "contact_pref": "Select how you prefer to be contacted.", "service": "Select a service.", "devices": "Select the number of devices.", "message": "Write a message of at least 10 characters.", "spam": "We couldn't validate the submission. Please try again.", "rate": "You've sent several requests. Please try again later." }
       }
+    },
+    "trust": {
+      "eyebrow": "Your purchase protected",
+      "items": [
+        { "icon": "warranty", "title": "1-year warranty",   "text": "All our GPS devices come with a 1-year warranty against manufacturing defects. If the device fails, we take care of it." },
+        { "icon": "coverage", "title": "Mexico & US Coverage", "text": "Devices equipped with multi-carrier SIMs for continuous automatic roaming across both countries." },
+        { "icon": "support",  "title": "Support included",  "text": "Our team is with you through setup and everyday use of the service, at no extra cost." },
+        { "icon": "nolock",  "title": "No lock-in",        "text": "Access the tracking service without long-term contract commitments. You decide when and how to use it." }
+      ]
     },
     "whatsapp": { "label": "Message us on WhatsApp", "message": "Hello, I would like information about GeoDisIA GPS tracking services." },
     "footer": { "services": "Services", "contact": "Contact", "privacy": "Privacy Policy", "rights": "All rights reserved." },
     "privacy": {
       "title": "Privacy Policy",
-      "draft": "Draft for owner review. Items marked [PENDING] must be completed before publishing.",
-      "updated": "Last updated: [PENDING]",
+      "updated": "Last updated: October 19, 2026",
       "back": "Back to Contact",
       "sections": [
-        { "h": "1. Data controller", "p": ["GeoDisIA (legal name: [PENDING]), located at [PENDING], is responsible for processing your personal data under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties.", "Privacy contact: ventas@geodisia.com · 442 181 49 95."] },
-        { "h": "2. Data collected on this website", "p": ["Through the contact form: name, email, phone, service of interest and the message you send us. We do not request sensitive data or access to your device's location when you visit this website."] },
-        { "h": "3. Purposes", "p": ["We use form data to respond to your request, advise you about our services and follow up on your inquiry. [PENDING: confirm whether there are secondary purposes, such as promotional information, and the opt-out mechanism.]"] },
-        { "h": "4. Location during contracted services", "p": ["Location data of vehicles, people or pets is processed only within a contracted service and is governed by a specific notice and terms provided at signup. [PENDING: applicable document.] For people, location is shared by agreement."] },
-        { "h": "5. ARCO rights and withdrawal", "p": ["You may request Access, Rectification, Cancellation or Opposition to the processing of your data, and withdraw your consent, by writing to ventas@geodisia.com with your name, a way to send you the response, proof of identity and a clear description of your request. Response times: [PENDING, as set by law]."] },
-        { "h": "6. Limiting use or disclosure", "p": ["You may ask to limit the use or disclosure of your data through the same channel used for ARCO rights. [PENDING: state whether an internal exclusion list will be used.]"] },
-        { "h": "7. Transfers", "p": ["We do not transfer your data to third parties without your consent, except as provided by law. [PENDING: list providers that process data on GeoDisIA's behalf, e.g. email or hosting services.]"] },
-        { "h": "8. Cookies and retention", "p": ["This website only stores your language preference in a technical cookie (geodisia_lang) for one year; we do not use advertising or analytics cookies. We keep form data for as long as needed to handle your request: [PENDING: period]."] },
-        { "h": "9. Changes to this notice", "p": ["Any changes to this notice will be published on this page, showing the date of the last update."] }
+        {
+          "h": "1. Data Controller",
+          "p": [
+            "Gerardo García Ortiz (trade name: GeoDisIA), located at Cto. Puerta del Sol 401-65, Ciudad del Sol, Querétaro, Qro., Mexico, is responsible for the processing and protection of your personal data in accordance with the Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP).",
+            "For inquiries, clarifications, or to exercise your privacy rights, please contact our dedicated privacy department at legal@geodisia.com or by phone at +52 442 679 48 74."
+          ]
+        },
+        {
+          "h": "2. Data Collected on this Website",
+          "p": [
+            "Through our contact form, we collect the following personal data: full name, email address, WhatsApp-enabled phone number, preferred contact method (WhatsApp or phone call), service of interest, estimated device count, and the inquiry message you choose to submit.",
+            "We do not collect sensitive personal data or access your device's geographical location merely by visiting or browsing this website."
+          ]
+        },
+        {
+          "h": "3. Purposes of Processing",
+          "p": [
+            "Personal data collected through the form is used primarily to respond to your inquiries, provide guidance regarding our satellite tracking solutions, and follow up on your commercial request.",
+            "Contact is conducted strictly according to your selected preference (WhatsApp or phone call). You hold the right at any time to reject communications or opt out of commercial follow-ups by notifying us through any of our contact channels."
+          ]
+        },
+        {
+          "h": "4. Location Data During Contracted Services",
+          "p": [
+            "The processing and monitoring of GPS location data for vehicles, individuals, or pets occurs strictly within the framework of a formally contracted service.",
+            "Upon contracting, clients receive the official document titled \"Confidencialidad de Datos de Ubicación\" (Location Data Confidentiality), which sets forth technical security mechanisms, position history retention periods, and strict conditions prohibiting location data sharing outside core system processing."
+          ]
+        },
+        {
+          "h": "5. ARCO Rights and Consent Revocation",
+          "p": [
+            "You have the right to Access, Rectify, Cancel, or Oppose (ARCO rights) the processing of your personal data, as well as revoke consent previously granted.",
+            "To exercise your ARCO rights or revoke consent, submit a written request to legal@geodisia.com. Requests are processed within the statutory timeframe of 15 to 20 business days, with the formal determination communicated via email.",
+            "To facilitate this procedure, you may download our official ARCO request form below to complete and attach to your email:"
+          ],
+          "download": {
+            "url": "docs/solicitud-derechos-arco.pdf",
+            "label": "Download Official ARCO Rights Request Form (PDF)"
+          }
+        },
+        {
+          "h": "6. Limiting Use or Disclosure",
+          "p": [
+            "You may limit the use or disclosure of your personal data by emailing legal@geodisia.com. Upon request, your information is promptly added to our internal \"GeoDisIA Exclusion List\" to ensure your data is excluded from commercial prospecting or marketing communications."
+          ]
+        },
+        {
+          "h": "7. Data Transfers",
+          "p": [
+            "GeoDisIA does not transfer your personal data to third parties without your consent, except under statutory exceptions provided by law.",
+            "Within GPS platform operations, location data is only transferred or shared via query APIs or automated data retransmission to external systems expressly authorized and configured by the user or client."
+          ]
+        },
+        {
+          "h": "8. Cookies and Data Retention",
+          "p": [
+            "This website uses a single essential technical cookie (geodisia_lang) to remember your language preference for one year. We do not use third-party tracking, advertising, or invasive analytics cookies.",
+            "Contact form data is retained for the duration of the inquiry or business relationship. Upon termination of the commercial relationship or upon the client's deletion request, personal data is permanently deleted or blocked."
+          ]
+        },
+        {
+          "h": "9. Changes to this Privacy Policy",
+          "p": [
+            "This privacy policy may be updated or amended to reflect legal requirements, operational changes, or privacy enhancements. Any updates will be published on this page, noting the last update date at the top of the policy."
+          ]
+        }
       ]
     }
   }

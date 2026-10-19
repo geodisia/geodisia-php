@@ -60,6 +60,131 @@ require dirname(__DIR__) . '/includes/header.php';
   </div>
 </section>
 
+<section id="plataforma" class="gd-section gd-section--platform">
+  <?php deco('right:-120px;top:20px;opacity:.35'); ?>
+  <div class="gd-container">
+    <div class="gd-platform__head">
+      <div>
+        <span class="gd-eyebrow"><?= e($t['platform']['eyebrow']) ?></span>
+        <h2 class="gd-h2"><?= e($t['platform']['title']) ?></h2>
+        <p class="gd-lead"><?= e($t['platform']['text']) ?></p>
+      </div>
+      <div class="gd-platform__channels">
+        <?php foreach ($t['platform']['channels'] as $ch): ?>
+          <div class="gd-channel-pill">
+            <span class="gd-channel-pill__icon"><?= $ICONS['channel_' . $ch['key']] ?? '' ?></span>
+            <div>
+              <strong><?= e($ch['title']) ?></strong>
+              <span><?= e($ch['badge']) ?></span>
+            </div>
+          </div>
+        <?php endforeach; ?>
+      </div>
+    </div>
+
+    <div class="gd-platform__grid">
+      <?php foreach ($t['platform']['features'] as $feat): ?>
+        <article class="gd-feat-card">
+          <div class="gd-feat-card__top">
+            <span class="gd-feat-card__icon"><?= $ICONS['feat_' . $feat['key']] ?? '' ?></span>
+            <span class="gd-feat-card__tag"><?= e($feat['tag']) ?></span>
+          </div>
+          <h3><?= e($feat['title']) ?></h3>
+          <p><?= e($feat['text']) ?></p>
+        </article>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<section id="integraciones" class="gd-section gd-section--dark">
+  <div class="gd-container">
+    <div class="gd-integ__head">
+      <div>
+        <span class="gd-eyebrow gd-eyebrow--light"><?= e($t['integrations']['eyebrow']) ?></span>
+        <h2 class="gd-h2 gd-h2--light"><?= e($t['integrations']['title']) ?></h2>
+        <p class="gd-lead gd-lead--light"><?= e($t['integrations']['text']) ?></p>
+      </div>
+      <a href="#contacto" class="gd-btn gd-btn--outline-light"><?= e($t['integrations']['cta']) ?></a>
+    </div>
+    <div class="gd-integ__grid">
+      <?php foreach ($t['integrations']['modes'] as $idx => $mode): ?>
+      <div class="gd-integ-card">
+        <div class="gd-integ-card__top">
+          <span class="gd-integ-card__tag"><?= e($mode['tag']) ?></span>
+          <?php if ($idx === 0): /* Push — arrow out */ ?>
+            <svg class="gd-integ-card__arrow" viewBox="0 0 48 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="0" y="10" width="28" height="4" rx="2" fill="url(#grad-push)"/>
+              <path d="M28 12 L40 4 L40 20 Z" fill="url(#grad-push)"/>
+              <defs><linearGradient id="grad-push" x1="0" y1="0" x2="48" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#00a8f4"/><stop offset="100%" stop-color="#00e4a7"/></linearGradient></defs>
+            </svg>
+          <?php else: /* Pull — arrow in */ ?>
+            <svg class="gd-integ-card__arrow" viewBox="0 0 48 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="20" y="10" width="28" height="4" rx="2" fill="url(#grad-pull)"/>
+              <path d="M20 12 L8 4 L8 20 Z" fill="url(#grad-pull)"/>
+              <defs><linearGradient id="grad-pull" x1="48" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#00a8f4"/><stop offset="100%" stop-color="#00e4a7"/></linearGradient></defs>
+            </svg>
+          <?php endif; ?>
+        </div>
+        <h3><?= e($mode['title']) ?></h3>
+        <p><?= e($mode['text']) ?></p>
+        <ul class="gd-integ-card__list">
+          <?php foreach ($mode['items'] as $item): ?>
+            <li><?= e($item) ?></li>
+          <?php endforeach; ?>
+        </ul>
+        <div class="gd-integ-card__code" aria-hidden="true">
+          <?php if ($idx === 0): ?>
+            <span class="tok-c">// GeoDisIA → Tu sistema</span><br>
+            <span class="tok-k">POST</span> <span class="tok-s">https://tu-servidor.com/gps</span><br>
+            <span class="tok-p">{</span> <span class="tok-a">"lat"</span>: <span class="tok-n">20.5889</span>, <span class="tok-a">"lng"</span>: <span class="tok-n">-100.3897</span>,<br>
+            &nbsp;&nbsp;<span class="tok-a">"unit"</span>: <span class="tok-s">"GD-042"</span>, <span class="tok-a">"ts"</span>: <span class="tok-n">1729165200</span> <span class="tok-p">}</span>
+          <?php else: ?>
+            <span class="tok-c">// Tu sistema → GeoDisIA</span><br>
+            <span class="tok-k">GET</span> <span class="tok-s">/api/v1/positions?unit=GD-042</span><br>
+            <span class="tok-p">[{</span> <span class="tok-a">"lat"</span>: <span class="tok-n">20.5889</span>, <span class="tok-a">"lng"</span>: <span class="tok-n">-100.3897</span>,<br>
+            &nbsp;&nbsp;<span class="tok-a">"speed"</span>: <span class="tok-n">72</span>, <span class="tok-a">"heading"</span>: <span class="tok-n">183</span> <span class="tok-p">}]</span>
+          <?php endif; ?>
+        </div>
+      </div>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<section id="cobertura" class="gd-section gd-section--coverage">
+  <?php deco('left:-120px;top:40px;opacity:.3'); ?>
+  <div class="gd-container">
+    <div class="gd-coverage__head">
+      <div>
+        <span class="gd-eyebrow"><?= e($t['coverage']['eyebrow']) ?></span>
+        <h2 class="gd-h2"><?= e($t['coverage']['title']) ?></h2>
+        <p class="gd-lead"><?= e($t['coverage']['text']) ?></p>
+      </div>
+      <div class="gd-coverage__stats">
+        <?php foreach ($t['coverage']['stats'] as $st): ?>
+          <div class="gd-cov-stat">
+            <strong><?= e($st['val']) ?></strong>
+            <span><?= e($st['label']) ?></span>
+          </div>
+        <?php endforeach; ?>
+      </div>
+    </div>
+    <div class="gd-coverage__cards">
+      <?php foreach ($t['coverage']['badges'] as $b): ?>
+        <article class="gd-cov-card">
+          <div class="gd-cov-card__top">
+            <span class="gd-cov-card__flag"><?= e($b['flag']) ?></span>
+            <span class="gd-cov-card__op"><?= e($b['operator']) ?></span>
+          </div>
+          <h3><?= e($b['country']) ?></h3>
+          <p><?= e($b['desc']) ?></p>
+        </article>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
 <section id="beneficios" class="gd-section gd-section--light">
   <?php deco('right:-140px;top:20px'); ?>
   <div class="gd-container">
@@ -73,6 +198,33 @@ require dirname(__DIR__) . '/includes/header.php';
   </div>
 </section>
 
+<section class="gd-trust-strip">
+  <div class="gd-container">
+    <p class="gd-trust-strip__eyebrow"><?= e($t['trust']['eyebrow']) ?></p>
+    <ul class="gd-trust-strip__list">
+      <?php foreach ($t['trust']['items'] as $item): ?>
+      <li class="gd-trust-item">
+        <span class="gd-trust-item__icon">
+          <?php if ($item['icon'] === 'warranty'): ?>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <?php elseif ($item['icon'] === 'coverage'): ?>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <?php elseif ($item['icon'] === 'support'): ?>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <?php else: ?>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <?php endif; ?>
+        </span>
+        <div>
+          <strong><?= e($item['title']) ?></strong>
+          <p><?= e($item['text']) ?></p>
+        </div>
+      </li>
+      <?php endforeach; ?>
+    </ul>
+  </div>
+</section>
+
 <section id="contacto" class="gd-section">
   <div class="gd-container gd-contact">
     <div>
@@ -81,7 +233,7 @@ require dirname(__DIR__) . '/includes/header.php';
       <p class="gd-lead"><?= e($t['contact']['text']) ?></p>
       <ul class="gd-contact__list">
         <li><span class="gd-ico"><?= $ICONS['mail'] ?></span><span><small><?= e($t['contact']['emailLabel']) ?></small><a href="mailto:ventas@geodisia.com">ventas@geodisia.com</a></span></li>
-        <li><span class="gd-ico"><?= $ICONS['phone'] ?></span><span><small><?= e($t['contact']['phoneLabel']) ?></small><a href="tel:+524421814995">442 181 49 95</a></span></li>
+        <li><span class="gd-ico"><?= $ICONS['phone'] ?></span><span><small><?= e($t['contact']['phoneLabel']) ?></small><a href="tel:+524426794874">442 679 48 74</a></span></li>
         <li><span class="gd-ico"><?= $ICONS['web'] ?></span><span><small><?= e($t['contact']['webLabel']) ?></small><a href="https://www.geodisia.com" target="_blank" rel="noopener">www.geodisia.com</a></span></li>
       </ul>
     </div>
@@ -99,9 +251,9 @@ require dirname(__DIR__) . '/includes/header.php';
           return '<span id="e-' . $n . '" class="gd-error" ' . (isset($errs[$n]) ? '' : 'hidden') . '>' . (isset($errs[$n]) ? e($f['errors'][$n]) : '') . '</span>';
       };
       ?>
-      <div class="gd-field"><label for="f-name"><?= e($f['name']) ?></label><input <?= $fieldAttrs('name') ?> autocomplete="name" required maxlength="100" value="<?= e($old['name'] ?? '') ?>"><?= $err('name') ?></div>
+      <div class="gd-field gd-field--full"><label for="f-name"><?= e($f['name']) ?></label><input <?= $fieldAttrs('name') ?> autocomplete="name" required maxlength="100" value="<?= e($old['name'] ?? '') ?>"><?= $err('name') ?></div>
       <div class="gd-field"><label for="f-email"><?= e($f['email']) ?></label><input <?= $fieldAttrs('email') ?> type="email" autocomplete="email" required maxlength="150" value="<?= e($old['email'] ?? '') ?>"><?= $err('email') ?></div>
-      <div class="gd-field"><label for="f-phone"><?= e($f['phone']) ?></label><input <?= $fieldAttrs('phone') ?> type="tel" autocomplete="tel" required maxlength="25" value="<?= e($old['phone'] ?? '') ?>"><?= $err('phone') ?></div>
+      <div class="gd-field"><label for="f-phone"><?= e($f['phone']) ?></label><input <?= $fieldAttrs('phone') ?> type="tel" autocomplete="tel" required maxlength="25" placeholder="<?= e($f['phonePlaceholder'] ?? '') ?>" value="<?= e($old['phone'] ?? '') ?>"><?= $err('phone') ?></div>
       <div class="gd-field"><label for="f-service"><?= e($f['service']) ?></label>
         <select <?= $fieldAttrs('service') ?> required>
           <option value=""><?= e($f['servicePlaceholder']) ?></option>
@@ -109,7 +261,21 @@ require dirname(__DIR__) . '/includes/header.php';
             <option value="<?= $k ?>" <?= $preService === $k ? 'selected' : '' ?>><?= e($t['services']['items'][$k]['title']) ?></option>
           <?php endforeach; ?>
         </select><?= $err('service') ?></div>
-      <div class="gd-field gd-field--full"><label for="f-message"><?= e($f['message']) ?></label><textarea <?= $fieldAttrs('message') ?> required maxlength="2000"><?= e($old['message'] ?? '') ?></textarea><?= $err('message') ?></div>
+      <div class="gd-field"><label for="f-devices"><?= e($f['devices']) ?></label>
+        <select <?= $fieldAttrs('devices') ?> required>
+          <option value=""><?= e($f['devicesPlaceholder']) ?></option>
+          <?php foreach ($f['devicesOptions'] as $opt): ?>
+            <option value="<?= e($opt) ?>"<?= ($old['devices'] ?? '') === $opt ? ' selected' : '' ?>><?= e($opt) ?></option>
+          <?php endforeach; ?>
+        </select><?= $err('devices') ?></div>
+      <div class="gd-field gd-field--full"><label for="f-contact_pref"><?= e($f['contactPref']) ?></label>
+        <select <?= $fieldAttrs('contact_pref') ?> required>
+          <option value=""><?= e($f['contactPrefPlaceholder']) ?></option>
+          <?php foreach ($f['contactPrefOptions'] as $val => $label): ?>
+            <option value="<?= e($val) ?>"<?= ($old['contact_pref'] ?? '') === $val ? ' selected' : '' ?>><?= e($label) ?></option>
+          <?php endforeach; ?>
+        </select><?= $err('contact_pref') ?></div>
+      <div class="gd-field gd-field--full"><label for="f-message"><?= e($f['message']) ?></label><textarea <?= $fieldAttrs('message') ?> required maxlength="512"><?= e($old['message'] ?? '') ?></textarea><?= $err('message') ?></div>
       <div class="gd-hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
       <p class="gd-consent gd-field--full"><?= e($f['privacy']) ?> <a href="<?= e(url('privacidad.php', $lang)) ?>"><?= e($f['privacyLink']) ?></a>.</p>
 
@@ -119,11 +285,11 @@ require dirname(__DIR__) . '/includes/header.php';
         <?php elseif ($flash && in_array($flash['status'] ?? '', ['not_configured', 'error', 'spam', 'rate'], true)): ?>
           <div class="gd-alert gd-alert--err"><?= e(match ($flash['status']) {
               'not_configured' => $f['notConfigured'], 'spam' => $f['errors']['spam'], 'rate' => $f['errors']['rate'], default => $f['failure'] }) ?>
-            <a href="mailto:ventas@geodisia.com">ventas@geodisia.com</a> · <a href="tel:+524421814995">442 181 49 95</a> · <a href="<?= e(wa_link($t['whatsapp']['message'])) ?>" target="_blank" rel="noopener">WhatsApp</a></div>
+            <a href="mailto:ventas@geodisia.com">ventas@geodisia.com</a> · <a href="tel:+524426794874">442 679 48 74</a> · <a href="<?= e(wa_link($t['whatsapp']['message'])) ?>" target="_blank" rel="noopener">WhatsApp</a></div>
         <?php endif; ?>
       </div>
       <template id="gd-tpl-ok"><div class="gd-alert gd-alert--ok"><?= e($f['success']) ?></div></template>
-      <template id="gd-tpl-err"><div class="gd-alert gd-alert--err"><span data-msg></span> <a href="mailto:ventas@geodisia.com">ventas@geodisia.com</a> · <a href="tel:+524421814995">442 181 49 95</a> · <a href="<?= e(wa_link($t['whatsapp']['message'])) ?>" target="_blank" rel="noopener">WhatsApp</a></div></template>
+      <template id="gd-tpl-err"><div class="gd-alert gd-alert--err"><span data-msg></span> <a href="mailto:ventas@geodisia.com">ventas@geodisia.com</a> · <a href="tel:+524426794874">442 679 48 74</a> · <a href="<?= e(wa_link($t['whatsapp']['message'])) ?>" target="_blank" rel="noopener">WhatsApp</a></div></template>
       <script type="application/json" id="gd-msgs"><?= json_encode(['not_configured' => $f['notConfigured'], 'error' => $f['failure'], 'spam' => $f['errors']['spam'], 'rate' => $f['errors']['rate']], JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 
       <div class="gd-field--full"><button type="submit" class="gd-btn gd-btn--primary"><?= e($f['submit']) ?></button></div>
