@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.geodisia.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.geodisia.com/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.geodisia.com/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.geodisia.com/" />
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.geodisia.com/index.php</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.geodisia.com/index.php?lang=es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.geodisia.com/index.php?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.geodisia.com/index.php" />
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.geodisia.com/privacidad.php</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.geodisia.com/privacidad.php?lang=es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.geodisia.com/privacidad.php?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.geodisia.com/privacidad.php" />
+    <lastmod>2026-10-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.geodisia.com/gracias.php</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.geodisia.com/gracias.php?lang=es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.geodisia.com/gracias.php?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.geodisia.com/gracias.php" />
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
+

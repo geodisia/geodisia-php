@@ -4,9 +4,11 @@
       "title": "GeoDisIA | Rastreo GPS para carga, autos, motos, personas y mascotas",
       "description": "GeoDisIA ofrece rastreo GPS para transporte de carga, automóviles, motos, personas y mascotas. Solicita información a un asesor.",
       "privacyTitle": "Aviso de Privacidad | GeoDisIA",
-      "privacyDescription": "Aviso de privacidad de GeoDisIA: datos que tratamos, finalidades y cómo ejercer tus derechos ARCO."
+      "privacyDescription": "Aviso de privacidad de GeoDisIA: datos que tratamos, finalidades y cómo ejercer tus derechos ARCO.",
+      "thanksTitle": "¡Solicitud Recibida! | GeoDisIA",
+      "thanksDescription": "Gracias por contactarnos. Tu solicitud de rastreo GPS o video telemetría ha sido recibida con éxito."
     },
-    "nav": { "home": "Inicio", "services": "Servicios", "platform": "Plataforma", "coverage": "Cobertura", "benefits": "Beneficios", "contact": "Contacto", "cta": "Solicitar información", "menu": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "skip": "Saltar al contenido", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege." },
+    "nav": { "home": "Inicio", "services": "Servicios", "video": "Video", "platform": "Plataforma", "coverage": "Cobertura", "benefits": "Beneficios", "contact": "Contacto", "cta": "Solicitar información", "menu": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "skip": "Saltar al contenido", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege." },
     "slogan": "Localiza. Analiza. Protege.",
     "hero": {
       "eyebrow": "Rastreo GPS",
@@ -23,11 +25,104 @@
       "note": "Imágenes ilustrativas.",
       "items": {
         "carga": { "title": "GPS para transporte de carga", "text": "Da seguimiento a la ubicación de tus unidades y mantén mayor visibilidad de sus recorridos. Facilita la coordinación del transporte y reduce el tiempo dedicado a confirmar dónde se encuentra una unidad.", "alt": "Tractocamión circulando por una carretera al amanecer" },
+        "video": { "title": "Video Telemetría / Dashcams", "text": "Monitoreo de video en tiempo real dentro y fuera de tus unidades para supervisar cabina, camino y carga con Inteligencia Artificial.", "alt": "Dashcam inteligente instalada en cabina de tractocamión" },
         "auto": { "title": "GPS para automóviles", "text": "Consulta la ubicación de tu automóvil y mantén una referencia de sus desplazamientos. Una forma práctica de tener mayor control y tranquilidad en tu día a día.", "alt": "Automóvil estacionado en una calle de la ciudad al anochecer" },
         "moto": { "title": "GPS para motos", "text": "Conoce dónde se encuentra tu moto y da seguimiento a sus recorridos, tanto para movilidad personal como para actividades de trabajo.", "alt": "Motociclista circulando por una vía urbana" },
         "personas": { "title": "GPS para personas", "text": "Facilita la localización y el acompañamiento de personas mediante información de ubicación compartida de manera acordada. Apoya la coordinación con familiares y responsables de su cuidado.", "alt": "Madre e hijo caminando de la mano en un parque" },
         "mascotas": { "title": "GPS para mascotas", "text": "Obtén una referencia de ubicación de tu mascota para acompañar sus paseos y facilitar su búsqueda si se aleja. Una ayuda adicional para su cuidado.", "alt": "Perro golden retriever corriendo en el pasto" }
       }
+    },
+    "dashcams": {
+      "eyebrow": "Video Telemetría & Dashcams",
+      "title": "Soluciones de video en tiempo real dentro de tus camiones",
+      "lead": "Accede a la transmisión de video en vivo desde la plataforma web o la app móvil en cualquier momento del trayecto. Supervisa la cabina del conductor, el camino frontal y la carga con cámaras inteligentes 4G LTE y algoritmos de Inteligencia Artificial para prevenir accidentes, auditar siniestros y elevar la seguridad de tu flota.",
+      "highlights": [
+        {
+          "icon": "live_stream",
+          "img": "assets/img/video-streaming-4g.jpg",
+          "alt": "Monitoreo y streaming en vivo 4G en tiempo real desde cabina y carretera",
+          "title": "Streaming en vivo 4G",
+          "text": "Conéctate al instante para ver video en directo desde el interior de la cabina y hacia la carretera, con audio bidireccional y posicionamiento GPS integrado."
+        },
+        {
+          "icon": "ai_brain",
+          "img": "assets/img/video-ia-adas-dms.jpg",
+          "alt": "Inteligencia Artificial ADAS y DMS con detección de fatiga y carril en conductor",
+          "title": "Inteligencia Artificial (ADAS & DMS)",
+          "text": "Alertas acústicas inmediatas ante fatiga, bostezos, uso de celular, distracción del conductor, riesgo de colisión frontal e invasión de carril."
+        },
+        {
+          "icon": "cloud_video",
+          "img": "assets/img/video-nube-evidencia.jpg",
+          "alt": "Evidencia automática de video e incidentes de telemetría respaldados en la nube",
+          "title": "Evidencia automática en la nube",
+          "text": "Grabación continua y carga automática de clips a la nube ante colisiones, frenadas bruscas, curvas peligrosas o activación de botón de pánico SOS."
+        },
+        {
+          "icon": "multi_cam",
+          "img": "assets/img/video-vision-perimetral.jpg",
+          "alt": "Visión perimetral de 360 grados y hasta 5 cámaras para tractocamiones",
+          "title": "Visión perimetral de hasta 5 cámaras",
+          "text": "Cobertura 360° para tractocamiones: elimina puntos ciegos laterales, monitorea el interior del remolque y asiste maniobras en reversa."
+        }
+      ],
+      "modelsTitle": "Dashcams JIMI IOT homologadas e integradas",
+      "modelsSubtitle": "Equipamiento de grado profesional con conectividad celular 4G LTE para camiones, transporte de carga pesada y flotas comerciales.",
+      "models": [
+        {
+          "model": "JIMI IOT JC450",
+          "tag": "Transporte Pesado & Flotillas",
+          "badge": "Hasta 4-5 Canales",
+          "desc": "El sistema multi-cámara más avanzado para tractocamiones, carga pesada y autobuses. Admite hasta 4 o 5 canales de video simultáneos para cobertura periférica total.",
+          "features": [
+            "Grabación multi-canal simultánea y transmisión en vivo vía 4G LTE",
+            "Algoritmos de IA integrados: ADAS (colisión / carril) y DMS (fatiga / distracción)",
+            "Doble ranura MicroSD con capacidad de hasta 512 GB en bucle continuo",
+            "Puertos RS232/TTL para telemetría, sensores de combustible y corte de motor",
+            "Cámara principal 1080P/720P con soporte de periféricos laterales y traseros"
+          ]
+        },
+        {
+          "model": "JIMI IOT JC4000D / JC400D",
+          "tag": "Seguridad Activa & DMS",
+          "badge": "IA de Fatiga & Distracción",
+          "desc": "Dashcam 4G inteligente enfocada en la seguridad activa y prevención de riesgos del operador. Combina cámara frontal y sensor infrarrojo DMS dedicado al conductor.",
+          "features": [
+            "Cámara frontal Full HD 1080P + cámara infrarroja DMS orientada al conductor",
+            "Detección proactiva de somnolencia, fatiga, uso de teléfono celular y distracciones",
+            "Alertas sonoras en cabina en tiempo real y transmisión remota a central de monitoreo",
+            "Análisis de conducta de manejo (frenado brusco, aceleración y curvas cerradas)",
+            "Botón de pánico SOS con envío de videoclip prioritario a la nube"
+          ]
+        },
+        {
+          "model": "JIMI IOT JC400P",
+          "tag": "Instalación Rápida Todo en Uno",
+          "badge": "Doble Lente Integrada",
+          "desc": "Solución dual integrada en un solo cuerpo compacto montado al parabrisas. Graba el camino y el interior de la cabina sin necesidad de cablear cámaras externas.",
+          "features": [
+            "Dos lentes integradas en el mismo chasis: frontal carretera + interior cabina",
+            "Transmisión de video en tiempo real 4G LTE y punto de acceso Wi-Fi local",
+            "Lente frontal con ángulo ajustable para una instalación limpia y estética",
+            "Monitoreo 24/7 con botón SOS, geocercas y detección automática de colisión",
+            "Ideal para furgonetas de reparto, camiones medianos y logística urbana"
+          ]
+        },
+        {
+          "model": "JIMI IOT JC181",
+          "tag": "Discreta & Compacta",
+          "badge": "Mini Dashcam 4G",
+          "desc": "Dashcam ultra compacta diseñada para colocarse discretamente detrás del espejo retrovisor. Brinda doble canal de video y funciones de seguridad vehicular esenciales.",
+          "features": [
+            "Cámara frontal Full HD 1080P a 30 FPS + cámara de cabina con visión nocturna",
+            "Conectividad 4G LTE Cat.1 con audio bidireccional para comunicación inmediata",
+            "Paro de motor remoto (corte de combustible/ignición preventivo ante emergencias)",
+            "GPS integrado con estampado automático de velocidad y coordenadas en video",
+            "Perfecta para camionetas utilitarias, flotillas ligeras y reparto de última milla"
+          ]
+        }
+      ],
+      "cta": "Solicitar cotización con Dashcams"
     },
     "platform": {
       "eyebrow": "Plataforma Web y App Móvil",
@@ -35,60 +130,78 @@
       "text": "Gestiona y supervisa tus unidades desde cualquier navegador o descarga nuestra aplicación móvil nativa para smartphones y tablets Android e iOS. Todo sincronizado en tiempo real.",
       "channels": [
         { "key": "web", "title": "Plataforma Web", "badge": "Acceso Web", "desc": "Compatible con Chrome, Safari, Edge y Firefox sin instalar software pesado." },
-        { "key": "android", "title": "App para Android", "badge": "Google Play", "desc": "Monitoreo en vivo, notificaciones push al instante y mapa táctil de alta respuesta." },
-        { "key": "apple", "title": "App para iOS", "badge": "App Store", "desc": "Experiencia nativa optimizada para iPhone y iPad con alertas prioritarias." }
+        { "key": "android", "url": "https://play.google.com/store/apps/details?id=com.softruck.geogisia", "title": "App para Android", "badge": "Google Play", "desc": "Monitoreo en vivo, notificaciones push al instante y mapa táctil de alta respuesta." },
+        { "key": "apple", "url": "https://apps.apple.com/mx/app/geodisia-tracking/id6825817621", "title": "App para iOS", "badge": "App Store", "desc": "Experiencia nativa optimizada para iPhone y iPad con alertas prioritarias." }
       ],
       "features": [
         {
           "key": "realtime",
+          "img": "assets/img/plat-realtime.jpg",
+          "alt": "Posicionamiento en tiempo real sobre mapa interactivo",
           "title": "Posicionamiento en tiempo real",
           "tag": "Segundo a segundo",
           "text": "Visualiza la ubicación precisa de tus vehículos sobre mapas de alta definición con actualización en vivo, velocidad, rumbo y estado de tráfico."
         },
         {
           "key": "vehicles",
+          "img": "assets/img/plat-vehicles.jpg",
+          "alt": "Control de vehículos, flota y estado de ignición",
           "title": "Control de vehículos",
           "tag": "Gestión de flota",
           "text": "Organiza vehículos por placas y marca. Monitorea estado de ignición (encendido/apagado), odómetro y registro de mantenimiento."
         },
         {
           "key": "devices",
+          "img": "assets/img/plat-devices.jpg",
+          "alt": "Diagnóstico y control técnico de dispositivos GPS",
           "title": "Control de dispositivos",
           "tag": "Telemetría & Hardware",
           "text": "Supervisa el estado técnico de cada GPS: nivel de batería de respaldo, calidad de señal celular/satélite, estado de conexión y sensores integrados."
         },
         {
           "key": "alerts",
+          "img": "assets/img/plat-alerts.jpg",
+          "alt": "Alertas inteligentes configurables en smartphone",
           "title": "Alertas inteligentes configurables",
           "tag": "Push · SMS · Correo",
           "text": "Recibe avisos inmediatos ante eventos críticos: exceso de velocidad, botón de pánico SOS, desconexión de batería, encendido no autorizado, movimiento sospechoso o remolque."
         },
         {
           "key": "geofences",
+          "img": "assets/img/plat-geofences.jpg",
+          "alt": "Definición de geocercas virtuales y zonas seguras",
           "title": "Definición de geocercas",
           "tag": "Zonas & Corredores",
           "text": "Delimita zonas seguras poligonales, circulares y rutas autorizadas. Recibe notificaciones automáticas en el momento exacto en que una unidad entra o sale."
         },
         {
           "key": "history",
+          "img": "assets/img/plat-history.jpg",
+          "alt": "Historial y reproducción interactiva de posiciones GPS",
           "title": "Historial de posiciones GPS",
           "tag": "Reproducción interactiva",
           "text": "Reproduce recorridos históricos paso a paso con animación visual, consulta tiempos de parada, velocidades alcanzadas y exporta datos para auditoría."
         },
         {
           "key": "commands",
+          "img": "assets/img/plat-commands.svg",
+          "alt": "Envío de comandos remotos y paro de motor preventivo",
           "title": "Envío de comandos a dispositivos",
           "tag": "Acciones remotas",
           "text": "Ejecuta comandos seguros a distancia: paro de motor / corte de combustible preventivo, reactivación de motor, petición de posición y reinicio del equipo."
         },
         {
           "key": "reports",
+          "img": "assets/img/plat-reports.svg",
+          "alt": "Reportes analíticos de investigación y diagnóstico",
           "title": "Reportes de investigación y diagnóstico",
           "tag": "Analítica operativa",
           "text": "Genera análisis completos de kilómetros recorridos, horas de motor, hábitos de conducción, paradas y diagnóstico de telemetría para tomar mejores decisiones."
         },
         {
           "key": "users",
+          "img": "assets/img/plat-users.svg",
+          "alt": "Gestión y control de usuarios, roles y permisos",
           "title": "Control y gestión de usuarios por plan",
           "tag": "Roles y permisos",
           "text": "Administra múltiples usuarios con niveles de acceso diferenciados (administrador, supervisor, monitorista) y asignación de unidades según el plan contratado."
@@ -186,7 +299,36 @@
       ]
     },
     "whatsapp": { "label": "Escríbenos por WhatsApp", "message": "Hola, me interesa conocer los servicios de rastreo GPS de GeoDisIA." },
-    "footer": { "services": "Servicios", "contact": "Contacto", "privacy": "Políticas de Privacidad", "rights": "Todos los derechos reservados." },
+    "footer": { "services": "Servicios", "contact": "Contacto", "social": "Redes sociales", "facebook": "Facebook", "instagram": "Instagram", "youtube": "Canal de YouTube", "privacy": "Políticas de Privacidad", "rights": "Todos los derechos reservados.", "madeBy": "Landing page hecha por" },
+    "thanks": {
+      "eyebrow": "Solicitud Confirmada",
+      "title": "¡Gracias por contactar a GeoDisIA!",
+      "subtitle": "Hemos recibido tu mensaje con éxito.",
+      "text": "Un asesor comercial y técnico especializado se comunicará contigo a la brevedad para brindarte la propuesta de valor y cotización adecuada a tus unidades.",
+      "stepsTitle": "¿Qué sucederá a continuación?",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Análisis de tus necesidades",
+          "desc": "Revisamos el tipo de vehículos (carga, automóviles, motocicletas o video telemetría) y la cobertura que requieres."
+        },
+        {
+          "num": "02",
+          "title": "Contacto personalizado",
+          "desc": "Te contactaremos por tu medio preferido (WhatsApp o llamada telefónica) con las mejores opciones y planes."
+        },
+        {
+          "num": "03",
+          "title": "Demostración & Cotización",
+          "desc": "Te mostramos la plataforma en tiempo real y te enviamos una cotización transparente sin plazos forzosos."
+        }
+      ],
+      "urgentTitle": "¿Requieres atención inmediata?",
+      "urgentText": "Si necesitas respuesta urgente o cotización prioritaria, contáctanos directamente por cualquiera de estos canales:",
+      "waBtn": "Chatear por WhatsApp ahora",
+      "callBtn": "Llamar al 442 679 48 74",
+      "backHome": "Volver a la página principal"
+    },
     "privacy": {
       "title": "Aviso de Privacidad",
       "updated": "Última actualización: 19 de Octubre de 2026",
@@ -266,9 +408,11 @@
       "title": "GeoDisIA | GPS tracking for cargo, cars, motorcycles, people and pets",
       "description": "GeoDisIA provides GPS tracking for cargo transport, cars, motorcycles, people and pets. Request information from an advisor.",
       "privacyTitle": "Privacy Policy | GeoDisIA",
-      "privacyDescription": "GeoDisIA privacy policy: data we process, purposes and how to exercise your ARCO rights."
+      "privacyDescription": "GeoDisIA privacy policy: data we process, purposes and how to exercise your ARCO rights.",
+      "thanksTitle": "Request Received! | GeoDisIA",
+      "thanksDescription": "Thank you for contacting us. Your GPS tracking or video telematics inquiry has been successfully received."
     },
-    "nav": { "home": "Home", "services": "Services", "platform": "Platform", "coverage": "Coverage", "benefits": "Benefits", "contact": "Contact", "cta": "Request information", "menu": "Open menu", "close": "Close menu", "lang": "Language", "skip": "Skip to content", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege. (Locate. Analyze. Protect.)" },
+    "nav": { "home": "Home", "services": "Services", "video": "Video", "platform": "Platform", "coverage": "Coverage", "benefits": "Benefits", "contact": "Contact", "cta": "Request information", "menu": "Open menu", "close": "Close menu", "lang": "Language", "skip": "Skip to content", "logoAlt": "GeoDisIA — Localiza. Analiza. Protege. (Locate. Analyze. Protect.)" },
     "slogan": "Locate. Analyze. Protect.",
     "hero": {
       "eyebrow": "GPS tracking",
@@ -285,11 +429,104 @@
       "note": "Illustrative images.",
       "items": {
         "carga": { "title": "GPS for cargo transport", "text": "Follow the location of your units and gain greater visibility of their routes. Makes transport coordination easier and reduces the time spent confirming where a unit is.", "alt": "Semi-truck driving on a highway at sunrise" },
+        "video": { "title": "Video Telematics / Dashcams", "text": "Real-time video monitoring inside and outside your vehicles to supervise cabin, road and cargo with Artificial Intelligence.", "alt": "Smart fleet dashcam mounted in truck cabin" },
         "auto": { "title": "GPS for cars", "text": "Check your car's location and keep a reference of its trips. A practical way to have more control and peace of mind every day.", "alt": "Car parked on a city street at dusk" },
         "moto": { "title": "GPS for motorcycles", "text": "Know where your motorcycle is and follow its routes, for both personal mobility and work activities.", "alt": "Motorcyclist riding on an urban road" },
         "personas": { "title": "GPS for people", "text": "Makes it easier to locate and accompany people through location information shared by agreement. Supports coordination with family members and caregivers.", "alt": "Mother and son walking hand in hand in a park" },
         "mascotas": { "title": "GPS for pets", "text": "Get a location reference for your pet to accompany its walks and make it easier to find if it wanders off. Extra help for its care.", "alt": "Golden retriever running on the grass" }
       }
+    },
+    "dashcams": {
+      "eyebrow": "Video Telematics & Dashcams",
+      "title": "Real-time in-cabin video solutions for your trucks",
+      "lead": "Access live video streaming from the web platform or mobile app at any moment during transit. Supervise the driver cabin, the road ahead, and cargo with intelligent 4G LTE dashcams and Artificial Intelligence algorithms designed to prevent accidents, audit incidents, and protect your fleet.",
+      "highlights": [
+        {
+          "icon": "live_stream",
+          "img": "assets/img/video-streaming-4g.jpg",
+          "alt": "Real-time 4G live streaming from truck cabin and road",
+          "title": "4G Live Streaming",
+          "text": "Connect instantly to view live video inside the cabin and on the road, with two-way audio communication and built-in GPS positioning."
+        },
+        {
+          "icon": "ai_brain",
+          "img": "assets/img/video-ia-adas-dms.jpg",
+          "alt": "Artificial Intelligence ADAS and DMS driver safety monitoring",
+          "title": "Artificial Intelligence (ADAS & DMS)",
+          "text": "Instant audible in-cab alerts for driver fatigue, yawning, phone distraction, forward collision warnings, and lane departure."
+        },
+        {
+          "icon": "cloud_video",
+          "img": "assets/img/video-nube-evidencia.jpg",
+          "alt": "Automatic cloud event video evidence and telemetry logs",
+          "title": "Automatic Cloud Event Evidence",
+          "text": "Continuous recording with instant cloud clip upload upon collision, harsh braking, sharp turns, or SOS emergency button activation."
+        },
+        {
+          "icon": "multi_cam",
+          "img": "assets/img/video-vision-perimetral.jpg",
+          "alt": "360-degree up to 5-camera perimeter view for commercial trucks",
+          "title": "Up to 5-Camera Perimeter View",
+          "text": "360° visibility for commercial trucks: eliminate side blind spots, monitor trailer interior, and assist rear docking maneuvers."
+        }
+      ],
+      "modelsTitle": "Approved & Integrated JIMI IOT Dashcams",
+      "modelsSubtitle": "Commercial-grade video surveillance hardware featuring 4G LTE cellular connectivity for heavy trucks and fleet logistics.",
+      "models": [
+        {
+          "model": "JIMI IOT JC450",
+          "tag": "Heavy Transport & Fleets",
+          "badge": "Up to 4-5 Channels",
+          "desc": "The most advanced multi-camera system for semi-trucks, heavy freight haulers, and buses. Supports up to 4 or 5 simultaneous video channels for full perimeter coverage.",
+          "features": [
+            "Simultaneous multi-channel recording and live streaming via 4G LTE",
+            "Built-in AI algorithms: ADAS (collision / lane drift) and DMS (fatigue / distraction)",
+            "Dual MicroSD slots supporting up to 512 GB continuous loop recording",
+            "RS232/TTL ports for telematics, fuel sensors, and engine immobilization",
+            "1080P/720P main unit with peripheral side and rear camera support"
+          ]
+        },
+        {
+          "model": "JIMI IOT JC4000D / JC400D",
+          "tag": "Active Safety & DMS",
+          "badge": "AI Fatigue & Distraction",
+          "desc": "Intelligent 4G fleet dashcam focused on active driver safety and accident prevention. Combines a road-facing camera with a dedicated DMS infrared driver sensor.",
+          "features": [
+            "1080P Full HD road camera + infrared cabin DMS camera focused on the driver",
+            "Proactive detection of drowsiness, fatigue, smartphone use, and distractions",
+            "Real-time audible cabin warnings and remote video alerts to monitoring dispatch",
+            "Driving behavior analytics (harsh braking, rapid acceleration, sharp turns)",
+            "SOS panic button with prioritized event video clip upload to the cloud"
+          ]
+        },
+        {
+          "model": "JIMI IOT JC400P",
+          "tag": "Quick All-In-One Setup",
+          "badge": "Integrated Dual Lens",
+          "desc": "An integrated dual-lens system built into a single compact housing mounted on the windshield. Captures both the road and cabin without routing extra external wires.",
+          "features": [
+            "Two built-in lenses in one chassis: forward road view + cabin interior view",
+            "4G LTE live video streaming and in-vehicle Wi-Fi hotspot connectivity",
+            "Adjustable front lens angle for clean, hassle-free windshield mounting",
+            "24/7 security monitoring with SOS button, geofences, and collision detection",
+            "Ideal for delivery vans, medium-duty trucks, and urban freight logistics"
+          ]
+        },
+        {
+          "model": "JIMI IOT JC181",
+          "tag": "Discreet & Compact",
+          "badge": "Mini 4G Dashcam",
+          "desc": "Ultra-compact dashcam designed to sit discreetly behind the rearview mirror. Delivers dual-channel video recording and essential vehicular security tools.",
+          "features": [
+            "1080P Full HD front camera at 30 FPS + cabin camera with infrared night vision",
+            "4G LTE Cat.1 connectivity with live two-way audio for immediate communication",
+            "Remote engine/fuel cut-off for preventive theft control and emergencies",
+            "Integrated GPS with automatic speed and location coordinate video stamping",
+            "Perfect for utility vans, light fleets, pickups, and last-mile delivery routes"
+          ]
+        }
+      ],
+      "cta": "Request Dashcam Quote"
     },
     "platform": {
       "eyebrow": "Web Platform & Mobile App",
@@ -297,60 +534,78 @@
       "text": "Manage and supervise your units from any browser or download our native mobile app for Android and iOS smartphones and tablets. Everything synchronized in real time.",
       "channels": [
         { "key": "web", "title": "Web Platform", "badge": "Web Access", "desc": "Compatible with Chrome, Safari, Edge, and Firefox with zero software installation." },
-        { "key": "android", "title": "Android App", "badge": "Google Play", "desc": "Live tracking, instant push notifications, and high-performance interactive map." },
-        { "key": "apple", "title": "iOS App", "badge": "App Store", "desc": "Native experience optimized for iPhone and iPad with priority security alerts." }
+        { "key": "android", "url": "https://play.google.com/store/apps/details?id=com.softruck.geogisia", "title": "Android App", "badge": "Google Play", "desc": "Live tracking, instant push notifications, and high-performance interactive map." },
+        { "key": "apple", "url": "https://apps.apple.com/mx/app/geodisia-tracking/id6825817621", "title": "iOS App", "badge": "App Store", "desc": "Native experience optimized for iPhone and iPad with priority security alerts." }
       ],
       "features": [
         {
           "key": "realtime",
+          "img": "assets/img/plat-realtime.jpg",
+          "alt": "Real-time positioning on interactive map",
           "title": "Real-time positioning",
           "tag": "Second by second",
           "text": "View precise unit location on high-resolution maps with live updates, speed, heading, and live traffic status."
         },
         {
           "key": "vehicles",
+          "img": "assets/img/plat-vehicles.jpg",
+          "alt": "Vehicle and fleet management dashboard",
           "title": "Vehicle & fleet management",
           "tag": "Fleet control",
           "text": "Organize vehicles by plate and model. Monitor ignition state (engine on/off), odometer, and service logs."
         },
         {
           "key": "devices",
+          "img": "assets/img/plat-devices.jpg",
+          "alt": "Device health and sensor monitoring interface",
           "title": "Device health & monitoring",
           "tag": "Hardware & Sensors",
           "text": "Supervise technical status of each GPS tracker: backup battery level, cellular/satellite signal quality, connection, and sensors."
         },
         {
           "key": "alerts",
+          "img": "assets/img/plat-alerts.jpg",
+          "alt": "Configurable smart alerts on mobile smartphone",
           "title": "Configurable smart alerts",
           "tag": "Push · SMS · Email",
           "text": "Instant notifications for critical triggers: speeding, panic SOS button, battery disconnect, unauthorized ignition, or towing."
         },
         {
           "key": "geofences",
+          "img": "assets/img/plat-geofences.jpg",
+          "alt": "Virtual geofence boundary setup on map",
           "title": "Geofence boundary setup",
           "tag": "Safe zones & routes",
           "text": "Draw polygonal, circular geofences, and authorized route corridors. Receive automated triggers upon zone entry and exit."
         },
         {
           "key": "history",
+          "img": "assets/img/plat-history.jpg",
+          "alt": "GPS position history and route playback",
           "title": "GPS position history & playback",
           "tag": "Interactive playback",
           "text": "Replay historical routes step-by-step with visual playback, review stop durations, recorded speeds, and export data for audits."
         },
         {
           "key": "commands",
+          "img": "assets/img/plat-commands.svg",
+          "alt": "Remote engine cutoff and command dispatch",
           "title": "Remote command dispatch",
           "tag": "Remote actions",
           "text": "Execute secure remote actions: preventive engine cutoff / fuel shutoff, engine restart, locate ping, and hardware reboot."
         },
         {
           "key": "reports",
+          "img": "assets/img/plat-reports.svg",
+          "alt": "Diagnostic and operational analytics reports",
           "title": "Diagnostic & investigation reports",
           "tag": "Operational analytics",
           "text": "Generate comprehensive reports on mileage, engine hours, driving behavior, idling periods, and diagnostic telemetry."
         },
         {
           "key": "users",
+          "img": "assets/img/plat-users.svg",
+          "alt": "Multi-user role and permission management",
           "title": "Multi-user management by plan",
           "tag": "Roles & permissions",
           "text": "Manage multiple user accounts with tiered access levels (administrator, supervisor, operator) and vehicle group assignment."
@@ -448,7 +703,36 @@
       ]
     },
     "whatsapp": { "label": "Message us on WhatsApp", "message": "Hello, I would like information about GeoDisIA GPS tracking services." },
-    "footer": { "services": "Services", "contact": "Contact", "privacy": "Privacy Policy", "rights": "All rights reserved." },
+    "footer": { "services": "Services", "contact": "Contact", "social": "Social Media", "facebook": "Facebook", "instagram": "Instagram", "youtube": "YouTube Channel", "privacy": "Privacy Policy", "rights": "All rights reserved.", "madeBy": "Landing page made by" },
+    "thanks": {
+      "eyebrow": "Request Confirmed",
+      "title": "Thank you for contacting GeoDisIA!",
+      "subtitle": "We have successfully received your inquiry.",
+      "text": "A specialized commercial and technical advisor will contact you shortly to provide the right proposal and quote tailored to your vehicles.",
+      "stepsTitle": "What happens next?",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Needs Assessment",
+          "desc": "We review your vehicle requirements (cargo fleets, cars, motorcycles, or video telematics) and coverage zones."
+        },
+        {
+          "num": "02",
+          "title": "Personalized Outreach",
+          "desc": "We connect with you via your preferred channel (WhatsApp or phone call) with optimal plan options."
+        },
+        {
+          "num": "03",
+          "title": "Live Demo & Quote",
+          "desc": "We walk you through our real-time platform and deliver a transparent quote with no long-term lock-in."
+        }
+      ],
+      "urgentTitle": "Need immediate assistance?",
+      "urgentText": "If you require urgent support or a priority quote, reach out directly through any of our channels:",
+      "waBtn": "Chat on WhatsApp now",
+      "callBtn": "Call an advisor: 442 679 48 74",
+      "backHome": "Back to Home"
+    },
     "privacy": {
       "title": "Privacy Policy",
       "updated": "Last updated: October 19, 2026",

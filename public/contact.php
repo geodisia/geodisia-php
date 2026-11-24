@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
-require dirname(__DIR__) . '/includes/bootstrap.php';
+$rootDir = is_dir(__DIR__ . '/includes') ? __DIR__ : dirname(__DIR__);
+require $rootDir . '/includes/bootstrap.php';
 
 $isAjax = ($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '') === 'fetch';
 $lang = in_array($_POST['lang'] ?? '', ['es', 'en'], true) ? $_POST['lang'] : $lang;
 
-function respond(string $status, array $errors = [], array $old = []): never {
+function respond(string $status, array $errors = [], array $old = []): void {
     global $isAjax, $lang;
     if (empty($_SESSION['csrf'])) {
         $_SESSION['csrf'] = bin2hex(random_bytes(32));
@@ -22,7 +23,8 @@ function respond(string $status, array $errors = [], array $old = []): never {
         exit;
     }
     $_SESSION['flash'] = ['status' => $status, 'errors' => $errors, 'old' => $status === 'ok' ? [] : $old];
-    header('Location: index.php?lang=' . $lang . '#contacto', true, 303);
+    $redirectUrl = ($status === 'ok') ? ('gracias.php?lang=' . $lang) : ('index.php?lang=' . $lang . '#contacto');
+    header('Location: ' . $redirectUrl, true, 303);
     exit;
 }
 
@@ -86,7 +88,7 @@ if (mb_strlen($old['name']) < 2 || !$noBreaks($old['name'])) $errors['name'] = t
 if (!filter_var($old['email'], FILTER_VALIDATE_EMAIL) || !$noBreaks($old['email'])) $errors['email'] = true;
 $digits = preg_replace('/\D/', '', $old['phone']);
 if (strlen($digits) < 10 || strlen($digits) > 15 || !$noBreaks($old['phone'])) $errors['phone'] = true;
-if (!in_array($old['service'], SERVICE_KEYS, true)) $errors['service'] = true;
+if (!in_array($old['service'], FORM_SERVICE_KEYS, true)) $errors['service'] = true;
 $validDevices = ['1 – 5', '6 – 10', '11 – 20', '21 – 50', '51 – 100', '101+'];
 if (!in_array($old['devices'], $validDevices, true)) $errors['devices'] = true;
 $validContactPref = ['whatsapp', 'llamada'];
@@ -96,7 +98,7 @@ if ($errors) respond('invalid', $errors, $old);
 
 // ---- Envío por SMTP (PHPMailer) ----
 $smtp = $CONFIG['smtp'] ?? null;
-$autoload = dirname(__DIR__) . '/vendor/autoload.php';
+$autoload = $rootDir . '/vendor/autoload.php';
 if (!$smtp || empty($smtp['host']) || empty($smtp['username']) || empty($CONFIG['mail_to']) || !is_file($autoload)) {
     error_log('[GeoDisIA] Formulario sin configurar: falta config/config.php o vendor/ (composer install).');
     respond('not_configured', [], $old);

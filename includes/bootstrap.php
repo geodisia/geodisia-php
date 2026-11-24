@@ -1,16 +1,28 @@
 <?php
 declare(strict_types=1);
 
+// ---- Seguridad y Ocultación de Errores ----
+ini_set('display_errors', '0');
+ini_set('display_startup_errors', '0');
+header_remove('X-Powered-By');
+header('X-Content-Type-Options: nosniff');
+header('X-Frame-Options: SAMEORIGIN');
+header('Referrer-Policy: strict-origin-when-cross-origin');
+header('Permissions-Policy: camera=(), microphone=(), geolocation=()');
+
 // ---- Sesión segura ----
 ini_set('session.gc_maxlifetime', '604800');
-session_set_cookie_params([
-    'lifetime' => 604800, 'path' => '/', 'secure' => !empty($_SERVER['HTTPS']),
-    'httponly' => true, 'samesite' => 'Lax',
-]);
-session_start();
+if (session_status() === PHP_SESSION_NONE) {
+    session_set_cookie_params([
+        'lifetime' => 604800, 'path' => '/', 'secure' => !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off',
+        'httponly' => true, 'samesite' => 'Lax',
+    ]);
+    @session_start();
+}
 
-// ---- Configuración (fuera de la carpeta pública) ----
-$configFile = dirname(__DIR__) . '/config/config.php';
+// ---- Detección de directorio base y configuración ----
+$baseDir = is_dir(__DIR__ . '/../config') ? dirname(__DIR__) : (is_dir(__DIR__ . '/config') ? __DIR__ : dirname(__DIR__));
+$configFile = $baseDir . '/config/config.php';
 $CONFIG = is_file($configFile) ? require $configFile : [];
 
 // ---- Idioma: ?lang= > cookie > español ----
@@ -19,17 +31,20 @@ $lang = 'es';
 if (isset($_GET['lang']) && in_array($_GET['lang'], $SUPPORTED, true)) {
     $lang = $_GET['lang'];
     setcookie('geodisia_lang', $lang, [
-        'expires' => time() + 31536000, 'path' => '/', 'secure' => !empty($_SERVER['HTTPS']),
+        'expires' => time() + 31536000, 'path' => '/', 'secure' => !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off',
         'httponly' => true, 'samesite' => 'Lax',
     ]);
 } elseif (isset($_COOKIE['geodisia_lang']) && in_array($_COOKIE['geodisia_lang'], $SUPPORTED, true)) {
     $lang = $_COOKIE['geodisia_lang'];
 }
 
-$ALL = json_decode((string) file_get_contents(dirname(__DIR__) . '/lang/i18n.json'), true, 512, JSON_THROW_ON_ERROR);
-$t = $ALL[$lang];
+$langFile = is_file($baseDir . '/lang/i18n.json') ? $baseDir . '/lang/i18n.json' : __DIR__ . '/../lang/i18n.json';
+$rawJson = is_file($langFile) ? (string) @file_get_contents($langFile) : '';
+$ALL = !empty($rawJson) ? (json_decode($rawJson, true) ?: []) : [];
+$t = $ALL[$lang] ?? ($ALL['es'] ?? []);
 $ICONS = require __DIR__ . '/icons.php';
 const SERVICE_KEYS = ['carga', 'auto', 'moto', 'personas', 'mascotas'];
+const FORM_SERVICE_KEYS = ['carga', 'video', 'auto', 'moto', 'personas', 'mascotas'];
 
 function e(?string $s): string { return htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
 function url(string $path, string $lang, string $hash = ''): string {

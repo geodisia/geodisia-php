@@ -1,6 +1,6 @@
 <?php
 /** @var array $t @var string $lang @var string $pageTitle @var string $pageDescription @var string $page */
-$self = $page === 'privacy' ? 'privacidad.php' : 'index.php';
+$self = match ($page) { 'privacy' => 'privacidad.php', 'thanks' => 'gracias.php', default => 'index.php' };
 $base = rtrim((string) ($CONFIG['site_url'] ?? 'https://www.geodisia.com'), '/');
 ?><!DOCTYPE html>
 <html lang="<?= e($lang) ?>">
@@ -23,14 +23,53 @@ $base = rtrim((string) ($CONFIG['site_url'] ?? 'https://www.geodisia.com'), '/')
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261123_1">
+  <script>window.dataLayer = window.dataLayer || [];</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "<?= e($base) ?>/#organization",
+        "name": "GeoDisIA",
+        "url": "<?= e($base) ?>",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "<?= e($base) ?>/assets/img/LogoVerticalBlanco.png"
+        },
+        "description": "<?= e($pageDescription) ?>",
+        "email": "ventas@geodisia.com",
+        "telephone": "+52-442-679-4874",
+        "sameAs": [
+          "https://www.facebook.com/share/19ifv52jCa",
+          "https://www.instagram.com/geodisia",
+          "https://www.youtube.com/@GeoDisIA"
+        ],
+        "areaServed": [
+          { "@type": "Country", "name": "Mexico" },
+          { "@type": "Country", "name": "United States" },
+          { "@type": "Country", "name": "Canada" }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "<?= e($base) ?>/#website",
+        "url": "<?= e($base) ?>",
+        "name": "GeoDisIA",
+        "inLanguage": "<?= $lang === 'es' ? 'es-MX' : 'en-US' ?>",
+        "publisher": { "@id": "<?= e($base) ?>/#organization" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="gd" style="margin:0">
 <a class="gd-skip" href="#main"><?= e($t['nav']['skip']) ?></a>
 <header class="gd-header">
   <div class="gd-container gd-header__inner">
     <a href="<?= e(url('index.php', $lang)) ?>" class="gd-logo">
-      <img src="assets/img/LogoHorizontalBlanco.webp" alt="<?= e($t['nav']['logoAlt']) ?>" width="170" height="62">
+      <img src="assets/img/LogoHorizontalBlanco.png" alt="<?= e($t['nav']['logoAlt']) ?>" width="170" height="62">
     </a>
     <button class="gd-burger" type="button" aria-expanded="false" aria-controls="gd-nav"
             aria-label="<?= e($t['nav']['menu']) ?>" data-label-open="<?= e($t['nav']['menu']) ?>" data-label-close="<?= e($t['nav']['close']) ?>"><span></span></button>
@@ -38,6 +77,7 @@ $base = rtrim((string) ($CONFIG['site_url'] ?? 'https://www.geodisia.com'), '/')
       <ul class="gd-nav__links">
         <li><a href="<?= e(url('index.php', $lang, 'inicio')) ?>"><?= e($t['nav']['home']) ?></a></li>
         <li><a href="<?= e(url('index.php', $lang, 'servicios')) ?>"><?= e($t['nav']['services']) ?></a></li>
+        <li><a href="<?= e(url('index.php', $lang, 'video')) ?>"><?= e($t['nav']['video']) ?></a></li>
         <li><a href="<?= e(url('index.php', $lang, 'plataforma')) ?>"><?= e($t['nav']['platform']) ?></a></li>
         <li><a href="<?= e(url('index.php', $lang, 'cobertura')) ?>"><?= e($t['nav']['coverage']) ?></a></li>
         <li><a href="<?= e(url('index.php', $lang, 'beneficios')) ?>"><?= e($t['nav']['benefits']) ?></a></li>

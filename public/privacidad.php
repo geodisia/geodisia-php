@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
-require dirname(__DIR__) . '/includes/bootstrap.php';
+$includesDir = is_dir(__DIR__ . '/includes') ? __DIR__ . '/includes' : dirname(__DIR__) . '/includes';
+require $includesDir . '/bootstrap.php';
 $page = 'privacy';
 $pageTitle = $t['meta']['privacyTitle'];
 $pageDescription = $t['meta']['privacyDescription'];
 $p = $t['privacy'];
-require dirname(__DIR__) . '/includes/header.php';
+require $includesDir . '/header.php';
 ?>
 <section class="gd-section gd-section--light">
   <div class="gd-container gd-privacy">
@@ -26,4 +27,4 @@ require dirname(__DIR__) . '/includes/header.php';
     <p style="margin-top:2.5rem"><a href="<?= e(url('index.php', $lang, 'contacto')) ?>" class="gd-btn gd-btn--primary"><?= e($p['back']) ?></a></p>
   </div>
 </section>
-<?php require dirname(__DIR__) . '/includes/footer.php'; ?>
+<?php require $includesDir . '/footer.php'; ?>

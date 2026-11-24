@@ -76,6 +76,16 @@
 
         if (data.status === 'ok') {
           status.appendChild(document.getElementById('gd-tpl-ok').content.cloneNode(true));
+          if (window.dataLayer) {
+            window.dataLayer.push({
+              event: 'generate_lead',
+              lead_service: form.elements['service'] ? form.elements['service'].value : ''
+            });
+          }
+          var langVal = (form.elements['lang'] ? form.elements['lang'].value : 'es');
+          setTimeout(function () {
+            window.location.href = 'gracias.php?lang=' + encodeURIComponent(langVal);
+          }, 900);
           form.reset();
         } else if (data.status === 'invalid') {
           (data.errors || []).forEach(function (k) { setError(k, true); });
@@ -91,5 +101,22 @@
         status.appendChild(node);
       })
       .finally(function () { btn.disabled = false; btn.textContent = form.dataset.submit; });
+  });
+
+  // Tracking de eventos de conversión para Google Ads y Analytics
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      if (window.dataLayer) {
+        window.dataLayer.push({ event: 'contact_whatsapp', link_url: el.href });
+      }
+    });
+  });
+
+  document.querySelectorAll('a[href^="tel:"]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      if (window.dataLayer) {
+        window.dataLayer.push({ event: 'contact_phone', phone_number: el.href.replace('tel:', '') });
+      }
+    });
   });
 })();

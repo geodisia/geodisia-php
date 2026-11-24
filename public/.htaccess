@@ -1,4 +1,11 @@
 Options -Indexes
-<FilesMatch "\.(json|md)$">
-  Require all denied
+
+# Bloquear acceso a archivos ocultos (dotfiles), configuraciones y documentación
+<FilesMatch "(^\.|\.config$|\.(json|md|log|ini|lock)$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
 </FilesMatch>

@@ -1,0 +1,23 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Bloquear acceso a carpetas privadas en caso de mala configuración del DocumentRoot
+  RewriteRule ^(config|includes|lang|vendor|\.git|\.agent) - [F,L]
+  RewriteRule \.(json|lock|md|log|ini|env)$ - [F,L]
+
+  # Redireccionar raíz a la carpeta pública si el servidor apunta a la raíz del proyecto
+  RewriteCond %{REQUEST_URI} !^/public/
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+<FilesMatch "(^\.|\.(json|lock|md|log|ini|env)$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
+</FilesMatch>
+

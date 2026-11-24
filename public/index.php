@@ -1,7 +1,8 @@
 <?php
 declare(strict_types=1);
-require dirname(__DIR__) . '/includes/bootstrap.php';
-require dirname(__DIR__) . '/includes/deco.php';
+$includesDir = is_dir(__DIR__ . '/includes') ? __DIR__ . '/includes' : dirname(__DIR__) . '/includes';
+require $includesDir . '/bootstrap.php';
+require $includesDir . '/deco.php';
 
 $page = 'home';
 $pageTitle = $t['meta']['title'];
@@ -12,9 +13,9 @@ $f = $t['contact']['form'];
 $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);
 $old = $flash['old'] ?? [];
 $errs = $flash['errors'] ?? [];
-$preService = $old['service'] ?? (in_array($_GET['servicio'] ?? '', SERVICE_KEYS, true) ? $_GET['servicio'] : '');
+$preService = $old['service'] ?? (in_array($_GET['servicio'] ?? '', FORM_SERVICE_KEYS, true) ? $_GET['servicio'] : '');
 
-require dirname(__DIR__) . '/includes/header.php';
+require $includesDir . '/header.php';
 ?>
 <section id="inicio" class="gd-hero">
   <?php deco('left:-120px;bottom:-60px'); ?>
@@ -41,7 +42,6 @@ require dirname(__DIR__) . '/includes/header.php';
         <span class="gd-eyebrow"><?= e($t['services']['eyebrow']) ?></span>
         <h2 class="gd-h2"><?= e($t['services']['title']) ?></h2>
       </div>
-      <p class="gd-note"><?= e($t['services']['note']) ?></p>
     </div>
     <div class="gd-cards">
       <?php foreach (SERVICE_KEYS as $k): $s = $t['services']['items'][$k]; ?>
@@ -60,6 +60,78 @@ require dirname(__DIR__) . '/includes/header.php';
   </div>
 </section>
 
+<section id="video" class="gd-section gd-section--video">
+  <?php deco('left:-100px;top:40px;opacity:.3'); ?>
+  <div class="gd-container">
+    <div class="gd-video__head">
+      <div>
+        <span class="gd-eyebrow"><?= e($t['dashcams']['eyebrow']) ?></span>
+        <h2 class="gd-h2"><?= e($t['dashcams']['title']) ?></h2>
+        <p class="gd-lead"><?= e($t['dashcams']['lead']) ?></p>
+      </div>
+      <div class="gd-video__badge-pill">
+        <span class="gd-video__live-dot" aria-hidden="true"></span>
+        <span><?= $lang === 'es' ? 'Transmisión 4G en tiempo real' : 'Real-time 4G live streaming' ?></span>
+      </div>
+    </div>
+
+    <div class="gd-video__highlights">
+      <?php foreach ($t['dashcams']['highlights'] as $hl): ?>
+        <article class="gd-vhighlight">
+          <?php if (!empty($hl['img'])): ?>
+            <div class="gd-vhighlight__media">
+              <img src="<?= e($hl['img']) ?>" alt="<?= e($hl['alt'] ?? $hl['title']) ?>" width="480" height="270" loading="lazy">
+              <span class="gd-vhighlight__badge-icon"><?= $ICONS[$hl['icon']] ?? '' ?></span>
+            </div>
+          <?php else: ?>
+            <span class="gd-vhighlight__icon"><?= $ICONS[$hl['icon']] ?? '' ?></span>
+          <?php endif; ?>
+          <div class="gd-vhighlight__body">
+            <strong><?= e($hl['title']) ?></strong>
+            <p><?= e($hl['text']) ?></p>
+          </div>
+        </article>
+      <?php endforeach; ?>
+    </div>
+
+    <div class="gd-video__models-header">
+      <div>
+        <h3 class="gd-h3"><?= e($t['dashcams']['modelsTitle']) ?></h3>
+        <p class="gd-note"><?= e($t['dashcams']['modelsSubtitle']) ?></p>
+      </div>
+    </div>
+
+    <div class="gd-dashcams__grid">
+      <?php foreach ($t['dashcams']['models'] as $m): ?>
+        <article class="gd-dashcam-card">
+          <div class="gd-dashcam-card__top">
+            <span class="gd-dashcam-card__tag"><?= e($m['tag']) ?></span>
+            <span class="gd-dashcam-card__badge"><?= e($m['badge']) ?></span>
+          </div>
+          <div class="gd-dashcam-card__head">
+            <span class="gd-dashcam-card__icon"><?= $ICONS['dashcam'] ?></span>
+            <div>
+              <h3><?= e($m['model']) ?></h3>
+            </div>
+          </div>
+          <p class="gd-dashcam-card__desc"><?= e($m['desc']) ?></p>
+          <ul class="gd-dashcam-card__features">
+            <?php foreach ($m['features'] as $feat): ?>
+              <li>
+                <span class="gd-dashcam-card__check"><?= $ICONS['check_bullet'] ?></span>
+                <span><?= e($feat) ?></span>
+              </li>
+            <?php endforeach; ?>
+          </ul>
+          <div class="gd-dashcam-card__foot">
+            <a href="<?= e('index.php?lang=' . $lang . '&servicio=video#contacto') ?>" class="gd-btn gd-btn--outline gd-btn--sm" data-service="video"><?= e($t['dashcams']['cta']) ?></a>
+          </div>
+        </article>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
 <section id="plataforma" class="gd-section gd-section--platform">
   <?php deco('right:-120px;top:20px;opacity:.35'); ?>
   <div class="gd-container">
@@ -71,13 +143,14 @@ require dirname(__DIR__) . '/includes/header.php';
       </div>
       <div class="gd-platform__channels">
         <?php foreach ($t['platform']['channels'] as $ch): ?>
-          <div class="gd-channel-pill">
+          <?php $chUrl = $ch['url'] ?? ''; ?>
+          <<?= $chUrl ? 'a href="' . e($chUrl) . '" target="_blank" rel="noopener"' : 'div' ?> class="gd-channel-pill">
             <span class="gd-channel-pill__icon"><?= $ICONS['channel_' . $ch['key']] ?? '' ?></span>
             <div>
               <strong><?= e($ch['title']) ?></strong>
               <span><?= e($ch['badge']) ?></span>
             </div>
-          </div>
+          </<?= $chUrl ? 'a' : 'div' ?>>
         <?php endforeach; ?>
       </div>
     </div>
@@ -85,6 +158,11 @@ require dirname(__DIR__) . '/includes/header.php';
     <div class="gd-platform__grid">
       <?php foreach ($t['platform']['features'] as $feat): ?>
         <article class="gd-feat-card">
+          <?php if (!empty($feat['img'])): ?>
+            <div class="gd-feat-card__media">
+              <img src="<?= e($feat['img']) ?>" alt="<?= e($feat['alt'] ?? $feat['title']) ?>" width="480" height="270" loading="lazy">
+            </div>
+          <?php endif; ?>
           <div class="gd-feat-card__top">
             <span class="gd-feat-card__icon"><?= $ICONS['feat_' . $feat['key']] ?? '' ?></span>
             <span class="gd-feat-card__tag"><?= e($feat['tag']) ?></span>
@@ -243,6 +321,10 @@ require dirname(__DIR__) . '/includes/header.php';
       <input type="hidden" name="csrf" value="<?= e($_SESSION['csrf']) ?>">
       <input type="hidden" name="lang" value="<?= e($lang) ?>">
       <input type="hidden" name="ts" value="<?= time() ?>">
+      <input type="hidden" name="utm_source" id="f-utm_source" value="">
+      <input type="hidden" name="utm_medium" id="f-utm_medium" value="">
+      <input type="hidden" name="utm_campaign" id="f-utm_campaign" value="">
+      <input type="hidden" name="utm_term" id="f-utm_term" value="">
       <?php
       $fieldAttrs = function (string $n) use ($errs): string {
           return 'id="f-' . $n . '" name="' . $n . '"' . (isset($errs[$n]) ? ' aria-invalid="true" aria-describedby="e-' . $n . '"' : '');
@@ -257,7 +339,7 @@ require dirname(__DIR__) . '/includes/header.php';
       <div class="gd-field"><label for="f-service"><?= e($f['service']) ?></label>
         <select <?= $fieldAttrs('service') ?> required>
           <option value=""><?= e($f['servicePlaceholder']) ?></option>
-          <?php foreach (SERVICE_KEYS as $k): ?>
+          <?php foreach (FORM_SERVICE_KEYS as $k): ?>
             <option value="<?= $k ?>" <?= $preService === $k ? 'selected' : '' ?>><?= e($t['services']['items'][$k]['title']) ?></option>
           <?php endforeach; ?>
         </select><?= $err('service') ?></div>
@@ -296,4 +378,4 @@ require dirname(__DIR__) . '/includes/header.php';
     </form>
   </div>
 </section>
-<?php require dirname(__DIR__) . '/includes/footer.php'; ?>
+<?php require $includesDir . '/footer.php'; ?>
