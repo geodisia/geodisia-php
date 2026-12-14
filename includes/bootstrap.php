@@ -1,6 +1,21 @@
 <?php
 declare(strict_types=1);
 
+// ---- Reemplazos para servidores sin la extensión mbstring ----
+if (!function_exists('mb_strlen')) {
+    function mb_strlen(string $s, ?string $encoding = null): int {
+        $n = preg_match_all('/./us', $s);
+        return $n === false ? strlen($s) : $n;
+    }
+}
+if (!function_exists('mb_substr')) {
+    function mb_substr(string $s, int $start, ?int $length = null, ?string $encoding = null): string {
+        $chars = preg_split('//u', $s, -1, PREG_SPLIT_NO_EMPTY);
+        if ($chars === false) return substr($s, $start, $length ?? PHP_INT_MAX);
+        return implode('', array_slice($chars, $start, $length));
+    }
+}
+
 // ---- Seguridad y Ocultación de Errores ----
 ini_set('display_errors', '0');
 ini_set('display_startup_errors', '0');
